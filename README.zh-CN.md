@@ -9,17 +9,17 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **25 篇独立预印本仓库**（23 篇理论计算机科学 / 算法博弈论 / 极值组合 + 2 篇 Lean 4 形式化数学论文）以及 **1 份开放问题笔记库**（共 **27 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **26 篇独立预印本仓库**（24 篇理论计算机科学 / 算法博弈论 / 极值组合 + 2 篇 Lean 4 形式化数学论文）以及 **1 份开放问题笔记库**（目前已绑 **27 个 Zenodo DOI**，其中 `#24` 待绑定 Zenodo），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
-> - **端到端 Lean 4 内核已验证（9 篇 · 合计 `36,950` 行代码：7 篇 TCS/AGT + 2 篇数学）**：在 `Lean 4.33.1 / 4.36.0 + Mathlib` 环境下从原始数学定义出发端到端证明至主定理，使用 `-DwarningAsError=true` 编译通过（退出码 `0`），零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
+> - **端到端 Lean 4 内核已验证（10 篇 · 合计 `39,637` 行代码：8 篇 TCS/AGT + 2 篇数学）**：在 `Lean 4.33.1 / 4.36.0` 环境下（其中 `#9, #13, #15, #16, #21–#23` 与 2 篇数学基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从原始数学定义出发端到端证明至主定理，零警告编译通过，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
 ---
 
-## 1. 已完成端到端 Lean 4 内核验证的论文（9 篇）
+## 1. 已完成端到端 Lean 4 内核验证的论文（10 篇）
 
-### 1.1 七篇理论计算机 / 算法博弈论预印本（`lean/EndToEnd.lean`）
+### 1.1 八篇理论计算机 / 算法博弈论预印本（`lean/EndToEnd.lean` / `lean4/`）
 
 | # | 仓库、PDF 与标题 | Zenodo DOI | Lean 4 源码与审计 | 代码量 / 定理数 | 已验证覆盖范围与诚实边界 |
 |---|---|---|---|---|---|
@@ -30,6 +30,7 @@
 | 21 | [**comparison-based-mms-distortion**](https://github.com/zianyan233/comparison-based-mms-distortion) · [PDF](https://github.com/zianyan233/comparison-based-mms-distortion/blob/main/paper/main.pdf)<br>Exact Distortion and Query Complexity Bounds for Comparison-Based Fair Division | [10.5281/zenodo.24963154](https://doi.org/10.5281/zenodo.24963154) | [EndToEnd.lean](https://github.com/zianyan233/comparison-based-mms-distortion/blob/main/lean/EndToEnd.lean) · [Audit](https://github.com/zianyan233/comparison-based-mms-distortion/blob/main/lean/END_TO_END_AUDIT.md) · [Log](https://github.com/zianyan233/comparison-based-mms-distortion/blob/main/lean/end_to_end_verification.log) | 5,267 行<br>96 个定理 | 从加性估值、`goodsMMS`/`choresMMS`、包比较等价类与确定性比较树出发，证明 $n=2$ 精确性、$(3,9)$ 下界（坏物 $44/43$、好物 $40/39$、严格分离 $4/1677$）、$(4,11)$ v2 精确扭曲度 $31/30$、有限约化 $D_{n,n^{2n}}$ 与变 $n$ PROP1/EF1 查询深度下界。$(3,8)$/$(3,9)$ 多面体上界枚举与 $(4,11)$ 网格搜索在 `scripts/verify.py` 复现。 |
 | 22 | [**online-mms-advice-bounds**](https://github.com/zianyan233/online-mms-advice-bounds) · [PDF](https://github.com/zianyan233/online-mms-advice-bounds/blob/main/paper/main.pdf)<br>Tightened Bounds for Online Maximin Share Allocations with Advice | [10.5281/zenodo.24963161](https://doi.org/10.5281/zenodo.24963161) | [EndToEnd.lean](https://github.com/zianyan233/online-mms-advice-bounds/blob/main/lean/EndToEnd.lean) · [Audit](https://github.com/zianyan233/online-mms-advice-bounds/blob/main/lean/END_TO_END_AUDIT.md) · [Log](https://github.com/zianyan233/online-mms-advice-bounds/blob/main/lean/end_to_end_verification.log) | 5,972 行<br>79 个声明（66 定理，13 引理） | 从在线到达树、`goodsMMS`/`choresMMS`、区间建议与无知随机分配器出发，证明 2 人确定性上界 $5/8 < 12/19$、无知期望满 MMS 最优值（$n=2$ 为 $1$、$n=3$ 为 $2$）、全维度队列加权区间下界 $(1+(47/17)(n-1)\sqrt{Q})^{-1}$ 与坏物删除精确阈值。小 $n$ 精确有理 LP 在 `scripts/verify.py` 复现。 |
 | 23 | [**multi-selection-pandora-orders**](https://github.com/zianyan233/multi-selection-pandora-orders) · [PDF](https://github.com/zianyan233/multi-selection-pandora-orders/blob/main/paper/main.pdf)<br>Unbounded Backup Identities and Logarithmic Inspection Menus in Multi-Selection Pandora Search | [10.5281/zenodo.24963619](https://doi.org/10.5281/zenodo.24963619) | [EndToEnd.lean](https://github.com/zianyan233/multi-selection-pandora-orders/blob/main/lean/EndToEnd.lean) · [Audit](https://github.com/zianyan233/multi-selection-pandora-orders/blob/main/lean/END_TO_END_AUDIT.md) · [Log](https://github.com/zianyan233/multi-selection-pandora-orders/blob/main/lean/end_to_end_verification.log) | 8,032 行<br>130 个定理 | 从有限支集多选 Pandora 盒子与策略树出发，形式化 Bellman 最优值（$V_h, O_1, O_2$、菜单、committing、固定样本）、精确 $r/h$ 闭盒预算与预留比值、固定非自适应下确界 $0$ 及 $[1-2e^{-2}, 30/31]$（$O_1$）与 $[1-2e^{-2}, 8/9]$（committing）界。4 盒极大极小 DP（$509633437/513515137$）与无界族有限检验在 `scripts/verify.py` 复现。 |
+| 24 | [**chores-efx-3agent**](https://github.com/zianyan233/chores-efx-3agent) · [PDF](https://github.com/zianyan233/chores-efx-3agent/blob/main/paper/efx_3agents_9chores.pdf)<br>Existence of EFX Allocations for Three Agents and Nine Additive Chores: A Dual-Certified, Lean-Formalized Proof | 待绑定 Zenodo | [MainTheorem.lean](https://github.com/zianyan233/chores-efx-3agent/blob/main/lean4/EFX/MainTheorem.lean) · [审计报告](https://github.com/zianyan233/chores-efx-3agent/blob/main/m9_audit_report.json) · [audit\_m9\_proof.py](https://github.com/zianyan233/chores-efx-3agent/blob/main/audit_m9_proof.py) | 2,687 行<br>纯 Lean 4.36.0（零 Mathlib） | 形式化加性坏物 `IsEFX`/`AllEFX`、零行引理、`efx_acyclic_envy`、5 情况插入引理 `efx_insertion_shared_cheapest`、完整规范化归约 `efx_of_canonical_alt`、剪枝等价 `badUnpruned_iff_badPruned`、`SplitTree`/`tree_sound`、`zhang16_implies_alt_rev`、有理数 Farkas 检查器及条件主定理 `efx_3_9_from_verified_tree`（零 `sorry`，仅标准公理）。基础情况 $m=8$ 与 16,740 叶 QF\_LRA 树（`417.05s` 七层审计 `ALL_PASSED: true`）由 `Z3` 与 `cvc5 --check-proofs` 外部验证；`companion_studies/` 另附 $m \in \{9..12\}$ 搜寻、三次下界及 `<3`-EFX 实验分析。 |
 
 ### 1.2 两篇 Lean 4 形式化数学论文
 
@@ -79,6 +80,6 @@
 lean -DwarningAsError=true lean/EndToEnd.lean
 ```
 
-（例如通过 `lake --dir <path-to-mathlib-project> env lean -DwarningAsError=true lean/EndToEnd.lean`。）
+（例如通过 `lake --dir <path-to-mathlib-project> env lean -DwarningAsError=true lean/EndToEnd.lean`；对于无 Mathlib 的 `#24 chores-efx-3agent`，在 `leanprover/lean4:v4.36.0` 下进入 `lean4/` 运行 `lake build` 即可。）
 
 **欢迎提 Issue、批评、核对定义或寻找反例！**
