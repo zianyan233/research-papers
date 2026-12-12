@@ -9,10 +9,10 @@
 
 > **About This Archive & Verification Transparency (Expect Mistakes)**
 >
-> This repository indexes **41 standalone preprint, research-note, and Lean 4 repositories** (32 in theoretical computer science, algorithmic game theory, combinatorics, and computability + 9 formal mathematics and obstruction studies) and **1 open-problems notes compendium**, backed by **44 Zenodo DOIs** and generated rapidly via an AI-assisted literature-probing, LaTeX, Python, and Lean 4 pipeline. See also [wangyuanhongde.com](https://wangyuanhongde.com).
+> This repository indexes **42 standalone preprint, research-note, and Lean 4 repositories** (32 in theoretical computer science, algorithmic game theory, combinatorics, and computability + 10 formal mathematics and obstruction studies) and **1 open-problems notes compendium**, backed by **45 Zenodo DOIs** and generated rapidly via an AI-assisted literature-probing, LaTeX, Python, and Lean 4 pipeline. See also [wangyuanhongde.com](https://wangyuanhongde.com).
 >
 > - **End-to-End / Full-Module Lean 4 Kernel-Verified (22 repos · `68,136` lines total: 13 TCS/AGT/Combinatorics + 9 Math/Obstructions)**: Formalized from mathematical definitions to main theorems in `Lean 4.25.0 / 4.33.1 / 4.36.0` (Mathlib for 21 repos; standalone zero-Mathlib `Init` for #24), compiling with zero `sorry`, zero custom axioms, and every `#print axioms` query reporting only Lean standard axioms (`{propext, Classical.choice, Quot.sound}`).
-> - **Recent notes with Lean-checked main arguments (3 repos)**: The stable-matching, Weihrauch, and double-disks notes below distinguish the exact subquestions answered from surrounding open questions.
+> - **Recent notes with Lean-checked main arguments (4 repos)**: The stable-matching, Weihrauch, double-disks, and monus semiring notes below distinguish the exact subquestions answered from surrounding open questions.
 > - **Algebraic / Finite-Instance Lean 4 + Python Checks (16 remaining papers)**: Each contains a compiled PDF, LaTeX source, independent Python verification scripts, and `lean/*.lean` proofs checking key algebraic identities and finite rational extremal instances (with zero `sorry`), **but not end-to-end formalizations from raw general definitions**. Full end-to-end formalization across these 16 papers is currently paused due to AI compute/quota limits.
 > - **Call for Audit**: Machine-checked proofs only verify logic inside the stated Lean definitions—they do not automatically verify academic novelty, literature attribution, or fidelity to standard informal definitions. **Peer researchers in TCS, AGT, combinatorics, and Lean 4 are warmly invited to inspect the PDFs, audits, and Lean code, and to open Issues or PRs flagging any flaws, definition mismatches, or counterexamples.**
 
@@ -20,7 +20,7 @@
 
 ## Recent Research Notes with Lean-Checked Main Arguments
 
-These notes each address the specific question or branch named below, not every question in the corresponding seminar section. Both include a PDF, formal proof files, and reproducibility materials.
+These notes each address the specific question or branch named below, not every question in the corresponding seminar section. Each includes a PDF, formal proof files, and reproducibility materials.
 
 | Research note | Zenodo | Verified result and scope |
 |---|---|---|
@@ -28,6 +28,7 @@ These notes each address the specific question or branch named below, not every 
 | [Graphs versus Indices of One-One Reductions](https://github.com/zianyan233/weihrauch-index-set-separation) · [v1.1 PDF](https://github.com/zianyan233/weihrauch-index-set-separation/blob/main/paper/main.pdf) · [Equivalent graph tasks](https://github.com/zianyan233/weihrauch-index-set-separation/blob/main/lean/ProductiveEquivalence.lean) · [Strict separation](https://github.com/zianyan233/weihrauch-index-set-separation/blob/main/lean/Separation.lean) | [v1.1 DOI](https://doi.org/10.5281/zenodo.25124816) · [v1.0 DOI](https://doi.org/10.5281/zenodo.25122960) | Resolves both questions of Dagstuhl 25131 §4.5, using computable characteristic graphs of productive functions: IndProd and IndRed are strongly Weihrauch equivalent, and IndRed is strictly below its index-output version under ordinary Weihrauch reducibility. |
 
 | [Covering by Double Disks: Approximation and Parameterized Complexity](https://github.com/zianyan233/double-disks-ptas-parameterized-hardness) · [PDF](https://github.com/zianyan233/double-disks-ptas-parameterized-hardness/blob/main/paper/main.pdf) · [Verification](https://github.com/zianyan233/double-disks-ptas-parameterized-hardness/blob/main/verification/clean.log) | [10.5281/zenodo.25125895](https://doi.org/10.5281/zenodo.25125895) | Addresses both questions in Dagstuhl 25201 §5.1. Q1: PTAS, but no FPTAS or exact polynomial-time algorithm unless P=NP. Q2: without a supplied bound on optimal small-disk support, exact FPT would imply FPT=W[1]. Lean checks core arguments; geometry and complexity bridges are spelled out in the paper. |
+| [Finite Threshold Tests for Monus Extensions of Semirings](https://github.com/zianyan233/monus-semiring-embedding) · [PDF](https://github.com/zianyan233/monus-semiring-embedding/blob/main/paper/main.pdf) · [Lean](https://github.com/zianyan233/monus-semiring-embedding/blob/main/lean/Reach.lean) | [10.5281/zenodo.25126781](https://doi.org/10.5281/zenodo.25126781) | Answers Dagstuhl 25081 §4.3: an exact source-only characterization by an infinite family of bounded finite tests, including a sharp classification through four elements. This is not a global decision algorithm. |
 
 ## 1. End-to-End Lean 4 Kernel-Verified Papers & Studies (22 Repositories)
 

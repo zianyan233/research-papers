@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **41 个独立预印本、研究笔记与 Lean 4 仓库**（32 项理论计算机科学、算法博弈论、组合数学与可计算性 + 9 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **44 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **42 个独立预印本、研究笔记与 Lean 4 仓库**（32 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **45 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（22 篇 · 合计 `68,136` 行代码：13 篇 TCS/AGT/组合 + 9 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（21 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期研究笔记（3 项）**：稳定匹配、Weihrauch 和双半径圆盘的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
+> - **近期研究笔记（4 项）**：稳定匹配、Weihrauch、双半径圆盘和 monus 半环的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -28,6 +28,7 @@
 | [一一归约：给出函数图与给出程序索引的差异](https://github.com/zianyan233/weihrauch-index-set-separation) · [v1.1 PDF](https://github.com/zianyan233/weihrauch-index-set-separation/blob/main/paper/main.pdf) · [图任务等价](https://github.com/zianyan233/weihrauch-index-set-separation/blob/main/lean/ProductiveEquivalence.lean) · [严格分离](https://github.com/zianyan233/weihrauch-index-set-separation/blob/main/lean/Separation.lean) | [v1.1 DOI](https://doi.org/10.5281/zenodo.25124816) · [v1.0 DOI](https://doi.org/10.5281/zenodo.25122960) | 回答 Dagstuhl 25131 §4.5 两问。在以生产函数的可计算特征图为输出的定义下，IndProd 和 IndRed 强 Weihrauch 等价；而 IndRed 在普通 Weihrauch 度下严格弱于输出程序索引的版本。 |
 
 | [双半径圆盘覆盖：近似算法与参数复杂度](https://github.com/zianyan233/double-disks-ptas-parameterized-hardness) · [PDF](https://github.com/zianyan233/double-disks-ptas-parameterized-hardness/blob/main/paper/main.pdf) · [验证记录](https://github.com/zianyan233/double-disks-ptas-parameterized-hardness/blob/main/verification/clean.log) | [10.5281/zenodo.25125895](https://doi.org/10.5281/zenodo.25125895) | 回答 Dagstuhl 25201 §5.1 两问：有 PTAS，除非 P=NP 否则没有 FPTAS 或精确多项式算法；不给最优解的小圆盘数量上界时，精确 FPT 将推出 FPT=W[1]。Lean 核验核心论证，几何与复杂度衔接见论文。 |
+| [半环嵌入 Monus 扩张的有限阈值检验](https://github.com/zianyan233/monus-semiring-embedding) · [PDF](https://github.com/zianyan233/monus-semiring-embedding/blob/main/paper/main.pdf) · [Lean](https://github.com/zianyan233/monus-semiring-embedding/blob/main/lean/Reach.lean) | [10.5281/zenodo.25126781](https://doi.org/10.5281/zenodo.25126781) | 回答 Dagstuhl 25081 §4.3：用无穷族有界有限检验精确刻画哪些半环可以嵌入，并分类至四个元素。不声称得到通用判定算法。 |
 
 ## 1. 已完成端到端 / 完整模块 Lean 4 内核验证的论文与研究（22 篇）
 
