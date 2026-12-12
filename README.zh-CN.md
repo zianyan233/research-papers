@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **44 个独立预印本、研究笔记与 Lean 4 仓库**（34 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **47 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **45 个独立预印本、研究笔记与 Lean 4 仓库**（35 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **48 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（22 篇 · 合计 `68,136` 行代码：13 篇 TCS/AGT/组合 + 9 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（21 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期研究笔记（6 项）**：下表六项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（7 项）**：下表七项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -29,6 +29,7 @@
 
 | [双半径圆盘覆盖：近似算法与参数复杂度](https://github.com/zianyan233/double-disks-ptas-parameterized-hardness) · [PDF](https://github.com/zianyan233/double-disks-ptas-parameterized-hardness/blob/main/paper/main.pdf) · [验证记录](https://github.com/zianyan233/double-disks-ptas-parameterized-hardness/blob/main/verification/clean.log) | [10.5281/zenodo.25125895](https://doi.org/10.5281/zenodo.25125895) | 回答 Dagstuhl 25201 §5.1 两问：有 PTAS，除非 P=NP 否则没有 FPTAS 或精确多项式算法；不给最优解的小圆盘数量上界时，精确 FPT 将推出 FPT=W[1]。Lean 核验核心论证，几何与复杂度衔接见论文。 |
 | [半环嵌入 Monus 扩张的有限阈值检验](https://github.com/zianyan233/monus-semiring-embedding) · [PDF](https://github.com/zianyan233/monus-semiring-embedding/blob/main/paper/main.pdf) · [Lean](https://github.com/zianyan233/monus-semiring-embedding/blob/main/lean/Reach.lean) | [10.5281/zenodo.25126781](https://doi.org/10.5281/zenodo.25126781) | 回答 Dagstuhl 25081 §4.3：用无穷族有界有限检验精确刻画哪些半环可以嵌入，并分类至四个元素。不声称得到通用判定算法。 |
+| [有限半环嵌入 Monus 半环的不可判定性](https://github.com/zianyan233/monus-embedding-undecidability) · [PDF](https://github.com/zianyan233/monus-embedding-undecidability/blob/main/paper/main.pdf) | [10.5281/zenodo.25130041](https://doi.org/10.5281/zenodo.25130041) | 给定有限自然有序有单位半环的完整运算表，判定是否存在嵌入不可判定，无论目标半环是任意还是有限。允许乘法不交换；此版本不主张交换输入子类的结果。Lean 核验核心归约。 |
 | [Pseudo-Mallows 的中心向外排序](https://github.com/zianyan233/pseudo-mallows-center-out) · [PDF](https://github.com/zianyan233/pseudo-mallows-center-out/blob/main/paper/center-out.pdf) | [10.5281/zenodo.25129001](https://doi.org/10.5281/zenodo.25129001) | ICML 2026 §2.2。中心向外排序的联合反向 KL 与 ELBO 遗憾渐近为零；弱信号下非中心向外的排序不满足该性质。不声称有限样本最优。 |
 | [一元概率语言无有限句法表示](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation) · [PDF](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation/blob/main/paper/main.pdf) | [10.5281/zenodo.25129027](https://doi.org/10.5281/zenodo.25129027) | ICALP 2025 §3.5 / Dagstuhl 25141 §3.17。一个三状态有理概率自动机识别的语言，其句法凸幺半群没有有限表示。 |
 
