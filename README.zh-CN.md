@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **57 个独立预印本、研究笔记与 Lean 4 仓库**（47 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **60 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **61 个独立预印本、研究笔记与 Lean 4 仓库**（51 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **64 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（22 篇 · 合计 `68,136` 行代码：13 篇 TCS/AGT/组合 + 9 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（21 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（19 项）**：下表十九项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（23 项）**：下表二十三项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -42,6 +42,10 @@
 | [随机种群控制的双指数临界规模](https://github.com/zianyan233/random-population-cutoff) · [PDF](https://github.com/zianyan233/random-population-cutoff/blob/main/paper/main.pdf) | [10.5281/zenodo.25134899](https://doi.org/10.5281/zenodo.25134899) | 回答 ICALP 2026 第 180 篇 §8：若存在首次失败规模，其大小至多是状态数的双指数。上下界匹配指数塔高度，不是内层最优指数。 |
 | [普遍可积不保证收益集合闭合](https://github.com/zianyan233/integrability-pomdp-payoff-sets) · [PDF](https://github.com/zianyan233/integrability-pomdp-payoff-sets/blob/main/paper/main.pdf) | [10.5281/zenodo.25134901](https://doi.org/10.5281/zenodo.25134901) | 用两状态反例否定 LICS 2026 第 68 篇 §6 的一阶矩推广。纯策略和全策略的收益及可达集合都未必紧。 |
 | [Shapley 分配下的强纳什稳定性](https://github.com/zianyan233/shapley-strong-stability) · [PDF](https://github.com/zianyan233/shapley-strong-stability/blob/main/paper/main.pdf) | [10.5281/zenodo.25134905](https://doi.org/10.5281/zenodo.25134905) | 回答 IJCAI 2026 第 60 篇 §6 的紧凑带符号二元输入问题：存在性 Σ₂P 完全，验证 coNP 完全，计数 #·coNP 完全。显式表是不同输入模型。 |
+| [拟阵竹园调度的线性周期算法](https://github.com/zianyan233/matroid-bamboo-linear-period) · [PDF](https://github.com/zianyan233/matroid-bamboo-linear-period/blob/main/paper/main.pdf) | [10.5281/zenodo.25135860](https://doi.org/10.5281/zenodo.25135860) | 回答 ICALP 2026 第 142 篇 §5 第一问：任意拟阵在独立性 oracle 下可多项式时间构造周期不超过 200n+1、高度严格小于 2 的竹园调度。不主张前缀偏差小于 1。 |
+| [近似稳定匹配的福利优化阈值](https://github.com/zianyan233/alpha-stable-welfare-threshold) · [PDF](https://github.com/zianyan233/alpha-stable-welfare-threshold/blob/main/paper/main.pdf) | [10.5281/zenodo.25135865](https://doi.org/10.5281/zenodo.25135865) | 回答 IJCAI 2026 第 379 篇 §6 的固定参数福利复杂度问题：阈值判定强 NP 完全，优化 APX 完全，完整严格偏好下仍成立。不主张最优近似常数。 |
+| [部分可观测马尔可夫决策过程的 Pareto 共终性](https://github.com/zianyan233/pareto-cofinality-pomdps) · [PDF](https://github.com/zianyan233/pareto-cofinality-pomdps/blob/main/paper/main.pdf) | [10.5281/zenodo.25135872](https://doi.org/10.5281/zenodo.25135872) | 回答 LICS 2026 第 68 篇 §7：用纯策略期望向量刻画所有可达收益均受某个 Pareto 最优收益支配的条件，允许无限期望。不是任意收益程序的通用判定器。 |
+| [Ulam k-Median 的单指数算法](https://github.com/zianyan233/ulam-k-median-single-exponential) · [PDF](https://github.com/zianyan233/ulam-k-median-single-exponential/blob/main/paper/main.pdf) | [10.5281/zenodo.25135874](https://doi.org/10.5281/zenodo.25135874) | 回答 ICALP 2026 第 19 篇 §5 的 Ulam k-Median 运行时间问题：联合参数单指数，单中心在 ETH 下不可次指数。不涉及 k-Center。 |
 | [Pseudo-Mallows 的中心向外排序](https://github.com/zianyan233/pseudo-mallows-center-out) · [PDF](https://github.com/zianyan233/pseudo-mallows-center-out/blob/main/paper/center-out.pdf) | [10.5281/zenodo.25129001](https://doi.org/10.5281/zenodo.25129001) | ICML 2026 §2.2。中心向外排序的联合反向 KL 与 ELBO 遗憾渐近为零；弱信号下非中心向外的排序不满足该性质。不声称有限样本最优。 |
 | [一元概率语言无有限句法表示](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation) · [PDF](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation/blob/main/paper/main.pdf) | [10.5281/zenodo.25129027](https://doi.org/10.5281/zenodo.25129027) | ICALP 2025 §3.5 / Dagstuhl 25141 §3.17。一个三状态有理概率自动机识别的语言，其句法凸幺半群没有有限表示。 |
 
