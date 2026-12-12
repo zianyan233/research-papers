@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **67 个独立预印本、研究笔记与 Lean 4 仓库**（57 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **70 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **69 个独立预印本、研究笔记与 Lean 4 仓库**（59 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **72 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（22 篇 · 合计 `68,136` 行代码：13 篇 TCS/AGT/组合 + 9 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（21 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（29 项）**：下表二十九项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（31 项）**：下表三十一项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -52,6 +52,8 @@
 | [让 mim-width 恰好增加一的图变换](https://github.com/zianyan233/mim-width-add-one) · [PDF](https://github.com/zianyan233/mim-width-add-one/blob/main/paper/main.pdf) | [10.5281/zenodo.25136458](https://doi.org/10.5281/zenodo.25136458) | 回答 ICALP 2026 第 83 篇 §5 的加一问题：普通与线性 mim-width 分别有精确加一变换；所有固定阈值 c≥2 的识别为 NP 完全，另给固定 c 对 2c 的间隙。 |
 | [两变量整数线性循环的最短周期无界](https://github.com/zianyan233/integer-loops-unbounded-cycle-length) · [PDF](https://github.com/zianyan233/integer-loops-unbounded-cycle-length/blob/main/paper/main.pdf) | [10.5281/zenodo.25136508](https://doi.org/10.5281/zenodo.25136508) | 回答 ICALP 2026 第 175 篇问题 12：仅两个状态变量、两条线性不等式就能得到任意长的最短正周期；也给出整点恰为完整环的五面有界单纯形。 |
 | [没有稀疏带符号树模型的遗传阶乘图类](https://github.com/zianyan233/factorial-graphs-without-sparse-signed-tree-models) · [PDF](https://github.com/zianyan233/factorial-graphs-without-sparse-signed-tree-models/blob/main/paper/main.pdf) | [10.5281/zenodo.25136678](https://doi.org/10.5281/zenodo.25136678) | 回答 ICALP 2026 第 40 篇问题 6：无四边形的图至少需要 m−n 个带符号横对；因此存在计数为阶乘级但不具有稀疏模型的遗传图类。 |
+| [线性支付比例附近的非歧视合约代价](https://github.com/zianyan233/linear-payment-ratio-contracts) · [PDF](https://github.com/zianyan233/linear-payment-ratio-contracts/blob/main/paper/main.pdf) | [10.5281/zenodo.25136820](https://doi.org/10.5281/zenodo.25136820) | 回答 IJCAI 2026 第 376 篇 §6：给出非歧视支付比例接近 n 时的精确有限公式；β/n→ρ 的极限由四次方程刻画，含 β=n。 |
+| [含大并列偏好的联盟帕累托分组](https://github.com/zianyan233/hedonic-pareto-large-ties) · [PDF](https://github.com/zianyan233/hedonic-pareto-large-ties/blob/main/paper/main.pdf) | [10.5281/zenodo.25136822](https://doi.org/10.5281/zenodo.25136822) | 回答 IJCAI 2026 第 5 篇 §4 的三个无差别偏好参数：标记少量例外代理和联盟即可固定参数求解帕累托最优分组；并列宽度三的困难性注明已有出处。 |
 | [Pseudo-Mallows 的中心向外排序](https://github.com/zianyan233/pseudo-mallows-center-out) · [PDF](https://github.com/zianyan233/pseudo-mallows-center-out/blob/main/paper/center-out.pdf) | [10.5281/zenodo.25129001](https://doi.org/10.5281/zenodo.25129001) | ICML 2026 §2.2。中心向外排序的联合反向 KL 与 ELBO 遗憾渐近为零；弱信号下非中心向外的排序不满足该性质。不声称有限样本最优。 |
 | [一元概率语言无有限句法表示](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation) · [PDF](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation/blob/main/paper/main.pdf) | [10.5281/zenodo.25129027](https://doi.org/10.5281/zenodo.25129027) | ICALP 2025 §3.5 / Dagstuhl 25141 §3.17。一个三状态有理概率自动机识别的语言，其句法凸幺半群没有有限表示。 |
 
