@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **49 个独立预印本、研究笔记与 Lean 4 仓库**（39 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **52 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **54 个独立预印本、研究笔记与 Lean 4 仓库**（44 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **57 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（22 篇 · 合计 `68,136` 行代码：13 篇 TCS/AGT/组合 + 9 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（21 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（11 项）**：下表十一项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（16 项）**：下表十六项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -34,6 +34,11 @@
 | [互异截止期下的三次访问强 NP 完全](https://github.com/zianyan233/three-visits-distinct-deadlines) · [PDF](https://github.com/zianyan233/three-visits-distinct-deadlines/blob/main/paper/main.pdf) | [10.5281/zenodo.25132530](https://doi.org/10.5281/zenodo.25132530) | 证明 ICALP 2026 猜想 62：截止期互异、每项任务恰好访问三次时，有限调度判定为强 NP 完全。不涉及无限版。 |
 | [互异截止期下的固定四次及以上访问](https://github.com/zianyan233/fixed-visits-distinct-deadlines) · [PDF](https://github.com/zianyan233/fixed-visits-distinct-deadlines/blob/main/paper/main.pdf) | [10.5281/zenodo.25132532](https://doi.org/10.5281/zenodo.25132532) | 每个固定的 k≥4，截止期互异且 N/(2k)<d<12N/5 时，有限 k 次访问仍强 NP 完全。不涉及无限版。 |
 | [无 H₃ 子图的导出不交路径](https://github.com/zianyan233/h3-free-induced-disjoint-paths) · [PDF](https://github.com/zianyan233/h3-free-induced-disjoint-paths/blob/main/paper/main.pdf) | [10.5281/zenodo.25132534](https://doi.org/10.5281/zenodo.25132534) | 回答 Dagstuhl 25041 §4.7：排除普通 H₃ 子图时，每个固定 k≥2 的判定问题 NP 完全；k=1 为多项式时间。 |
+| [配对共享随机性的猜硬币博弈](https://github.com/zianyan233/dicey-matching-pennies-parity) · [PDF](https://github.com/zianyan233/dicey-matching-pennies-parity/blob/main/paper/main.pdf) | [10.5281/zenodo.25133650](https://doi.org/10.5281/zenodo.25133650) | 证明 LICS 2026 猜想 36 的偶数公式；一个精确五人反例否定所有至少五人的奇数公式。并未确定新的奇数最优值。 |
+| [邻边可度量图的穿孔三角图刻画](https://github.com/zianyan233/neighborly-graph-metrizability) · [PDF](https://github.com/zianyan233/neighborly-graph-metrizability/blob/main/paper/main.pdf) | [10.5281/zenodo.25133652](https://doi.org/10.5281/zenodo.25133652) | 用可生成的图区间精确刻画 OWR 1/2026 的允许并列最短路情形。对每个至少七个顶点的阶数，失败图最少恰缺八条边。 |
+| [王氏瓦片与有限交换半环的 Monus 扩张](https://github.com/zianyan233/commutative-monus-tiling) · [PDF](https://github.com/zianyan233/commutative-monus-tiling/blob/main/paper/main.pdf) | [10.5281/zenodo.25133654](https://doi.org/10.5281/zenodo.25133654) | 独立的平铺归约证明，即使有限输入交换，嵌入判定仍不可判定。覆盖目标是否限定为有限或交换的四种组合。 |
+| [2-系统中的竹子高度无界](https://github.com/zianyan233/unbounded-bamboo-heights-two-systems) · [PDF](https://github.com/zianyan233/unbounded-bamboo-heights-two-systems/blob/main/paper/main.pdf) | [10.5281/zenodo.25133659](https://doi.org/10.5281/zenodo.25133659) | 否定 ICALP 2026 第 142 篇开放问题 2：即使共同可行增长率为 1/2，两种计时口径下的最优高度仍无界。未涉及问题 1。 |
+| [时序近似 EF1 的次线性重排序缓冲区](https://github.com/zianyan233/sublinear-buffers-temporal-ef1) · [PDF](https://github.com/zianyan233/sublinear-buffers-temporal-ef1/blob/main/paper/general.pdf) | [10.5281/zenodo.25133661](https://doi.org/10.5281/zenodo.25133661) | 回答 NeurIPS 2026 §6 的近似小缓冲区问题：固定人数，纯商品与纯杂务均适用。不解决单件逐步精确 EF1 的独立缺口。 |
 | [Pseudo-Mallows 的中心向外排序](https://github.com/zianyan233/pseudo-mallows-center-out) · [PDF](https://github.com/zianyan233/pseudo-mallows-center-out/blob/main/paper/center-out.pdf) | [10.5281/zenodo.25129001](https://doi.org/10.5281/zenodo.25129001) | ICML 2026 §2.2。中心向外排序的联合反向 KL 与 ELBO 遗憾渐近为零；弱信号下非中心向外的排序不满足该性质。不声称有限样本最优。 |
 | [一元概率语言无有限句法表示](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation) · [PDF](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation/blob/main/paper/main.pdf) | [10.5281/zenodo.25129027](https://doi.org/10.5281/zenodo.25129027) | ICALP 2025 §3.5 / Dagstuhl 25141 §3.17。一个三状态有理概率自动机识别的语言，其句法凸幺半群没有有限表示。 |
 
