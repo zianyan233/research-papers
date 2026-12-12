@@ -9,13 +9,23 @@
 
 > **About This Archive & Verification Transparency (Expect Mistakes)**
 >
-> This repository indexes **38 standalone preprints & Lean 4 repositories** (29 in Theoretical Computer Science / Algorithmic Game Theory / Extremal Combinatorics + 9 formal mathematics & obstruction studies) and **1 open-problems notes compendium**, backed by **40 Zenodo DOIs** and generated rapidly via an AI-assisted literature-probing, LaTeX, Python, and Lean 4 pipeline. See also [wangyuanhongde.com](https://wangyuanhongde.com).
+> This repository indexes **40 standalone preprint, research-note, and Lean 4 repositories** (31 in theoretical computer science, algorithmic game theory, combinatorics, and computability + 9 formal mathematics and obstruction studies) and **1 open-problems notes compendium**, backed by **42 Zenodo DOIs** and generated rapidly via an AI-assisted literature-probing, LaTeX, Python, and Lean 4 pipeline. See also [wangyuanhongde.com](https://wangyuanhongde.com).
 >
 > - **End-to-End / Full-Module Lean 4 Kernel-Verified (22 repos · `68,136` lines total: 13 TCS/AGT/Combinatorics + 9 Math/Obstructions)**: Formalized from mathematical definitions to main theorems in `Lean 4.25.0 / 4.33.1 / 4.36.0` (Mathlib for 21 repos; standalone zero-Mathlib `Init` for #24), compiling with zero `sorry`, zero custom axioms, and every `#print axioms` query reporting only Lean standard axioms (`{propext, Classical.choice, Quot.sound}`).
+> - **Recent notes with Lean-checked main arguments (2 repos)**: The stable-matching and Weihrauch notes below distinguish the exact subquestions answered from surrounding open questions.
 > - **Algebraic / Finite-Instance Lean 4 + Python Checks (16 remaining papers)**: Each contains a compiled PDF, LaTeX source, independent Python verification scripts, and `lean/*.lean` proofs checking key algebraic identities and finite rational extremal instances (with zero `sorry`), **but not end-to-end formalizations from raw general definitions**. Full end-to-end formalization across these 16 papers is currently paused due to AI compute/quota limits.
 > - **Call for Audit**: Machine-checked proofs only verify logic inside the stated Lean definitions—they do not automatically verify academic novelty, literature attribution, or fidelity to standard informal definitions. **Peer researchers in TCS, AGT, combinatorics, and Lean 4 are warmly invited to inspect the PDFs, audits, and Lean code, and to open Issues or PRs flagging any flaws, definition mismatches, or counterexamples.**
 
 ---
+
+## Recent Research Notes with Lean-Checked Main Arguments
+
+These two notes each address the specific question or branch named below, not every question in the corresponding seminar section. Both include a PDF, formal proof files, and reproducibility materials.
+
+| Research note | Zenodo | Verified result and scope |
+|---|---|---|
+| [A Single Bottom Exception Makes Typed Max SMTI W[1]-Hard](https://github.com/zianyan233/typed-smti-bottom-exception-hardness) · [PDF](https://github.com/zianyan233/typed-smti-bottom-exception-hardness/blob/main/paper/main.pdf) · [Lean](https://github.com/zianyan233/typed-smti-bottom-exception-hardness/blob/main/lean/Reduction.lean) | [10.5281/zenodo.25122947](https://doi.org/10.5281/zenodo.25122947) | Addresses the bottom-of-list branch of Dagstuhl 25342 §4.6. A verified reduction proves W[1]-hardness in the total number of types, even with women-only demotions. This is not a classification of other exception models. |
+| [Graphs versus Indices of One-One Reductions](https://github.com/zianyan233/weihrauch-index-set-separation) · [PDF](https://github.com/zianyan233/weihrauch-index-set-separation/blob/main/paper/main.pdf) · [Lean](https://github.com/zianyan233/weihrauch-index-set-separation/blob/main/lean/Separation.lean) | [10.5281/zenodo.25122960](https://doi.org/10.5281/zenodo.25122960) | Answers the second question of Dagstuhl 25131 §4.5: graph names are strictly weaker than indices in the stated ordinary Weihrauch comparison. The first question, involving IndProd, is not settled in this note. |
 
 ## 1. End-to-End Lean 4 Kernel-Verified Papers & Studies (22 Repositories)
 
