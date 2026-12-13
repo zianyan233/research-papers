@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **79 个独立预印本、研究笔记与 Lean 4 仓库**（69 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **83 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **81 个独立预印本、研究笔记与 Lean 4 仓库**（71 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **85 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（22 篇 · 合计 `68,136` 行代码：13 篇 TCS/AGT/组合 + 9 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（21 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（41 项）**：下表四十一项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（43 项）**：下表四十三项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,8 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [有界记忆学习的方阵 SQ 反例](https://github.com/zianyan233/bounded-memory-sq-counterexample) · [PDF](https://github.com/zianyan233/bounded-memory-sq-counterexample/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/bounded-memory-sq-counterexample/blob/v1.0.0/lean/SquareSQ/Growth.lean) | [10.5281/zenodo.25144959](https://doi.org/10.5281/zenodo.25144959) | 反驳 NeurIPS 2020 第 3 页印刷版猜想 1 的必要性方向，采用对称分离矩阵和已知均匀分布。定理 1–2 不受影响。 |
+| [显式二元 DFA 求交的紧空间界](https://github.com/zianyan233/dfa-intersection-tight-space) · [PDF](https://github.com/zianyan233/dfa-intersection-tight-space/blob/v1.1.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/dfa-intersection-tight-space/blob/v1.1.0/lean/Bank.lean) | [10.5281/zenodo.25144961](https://doi.org/10.5281/zenodo.25144961) | 给出可变数量显式完整二元 DFA 求交的紧非确定性空间界和最短见证指数。改进 Wehar §4；不解决 §7 固定 k 的时间问题。 |
 | [每种 ERM 的普适一致性](https://github.com/zianyan233/erm-cantor-obstruction) · [PDF](https://github.com/zianyan233/erm-cantor-obstruction/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/erm-cantor-obstruction/blob/v1.0.0/lean/AnchorPattern/Selectors.lean) | [10.5281/zenodo.25144032](https://doi.org/10.5281/zenodo.25144032) | 回应 NeurIPS 2024 第4页定性原题：标准 Borel 参数及 Polish 输入下的 Cantor 障碍，以及一般可测空间的有限测试判据；不主张解决编号速率问题。 |
 | [树、一般一元与布尔查询的三重指数基数](https://github.com/zianyan233/triply-exponential-cq-bases) · [PDF](https://github.com/zianyan233/triply-exponential-cq-bases/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/triply-exponential-cq-bases/blob/v1.0.0/lean/TreeBasis.lean) | [10.5281/zenodo.25144034](https://doi.org/10.5281/zenodo.25144034) | 改进 JACM 题源的既有基成员数量下界：固定签名下，显式样本的最小基恰需 2^(2^L) 个成员。不是单条查询长度或命名猜想。 |
 | [弦图任意根树形图的枢轴 Gray 码](https://github.com/zianyan233/chordal-arborescence-pivot-gray-code) · [PDF](https://github.com/zianyan233/chordal-arborescence-pivot-gray-code/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/chordal-arborescence-pivot-gray-code/blob/v1.0.0/lean/IntervalPivot.lean) | [10.5281/zenodo.25143283](https://doi.org/10.5281/zenodo.25143283) | 回答 Liu–Wong 2026 预印本 §5：任意指定根，首棵树后逐条输出枢轴改动，弦图总时间 O(n + m + 树数)。不声称循环顺序。 |
