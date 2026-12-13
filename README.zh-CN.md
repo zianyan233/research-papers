@@ -9,21 +9,23 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **82 个独立预印本、研究笔记与 Lean 4 仓库**（71 项理论计算机科学、算法博弈论、组合数学与可计算性 + 11 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **87 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **84 个独立预印本、研究笔记与 Lean 4 仓库**（72 项理论计算机科学、算法博弈论、组合数学与可计算性 + 12 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **89 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（22 篇 · 合计 `68,136` 行代码：13 篇 TCS/AGT/组合 + 9 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（21 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（44 项）**：下表四十四项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（46 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
 ---
 
-## 近期研究笔记：主论证已通过 Lean 验证
+## 近期预印本与研究笔记：含 Lean 验证
 
 以下各篇只解决表中写明的问题或分支，不代表对应研讨会小节的全部问题已解决。每篇都附有论文 PDF、形式化证明和复现材料。
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [列行性质常数 1 的双多项式反例](https://github.com/zianyan233/hartz-column-row-counterexample) · [PDF](https://github.com/zianyan233/hartz-column-row-counterexample/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/hartz-column-row-counterexample/blob/v1.0.0/lean/HartzWitness.lean) | [10.5281/zenodo.25150058](https://doi.org/10.5281/zenodo.25150058) | 否定 [Hartz，Acta Mathematica 231，问题 5.3](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2023/0231/0002/ACTA-2023-0231-0002-a002.pdf#page=40) 的普遍说法：d=4、a=231/100 时列收缩但行不收缩。非全参数分类；解析空间对应由正文证明。 |
+| [有向图染色的条件性方法](https://github.com/zianyan233/icalp53-dicoloring-conditional-notes) · [PDF](https://github.com/zianyan233/icalp53-dicoloring-conditional-notes/blob/v1.0.0/paper/main.pdf) · [验证包](https://github.com/zianyan233/icalp53-dicoloring-conditional-notes/blob/v1.0.0/verification/conditional-v12.zip) | [10.5281/zenodo.25150068](https://doi.org/10.5281/zenodo.25150068) | **未解研究笔记**：[ICALP 2026 第 53 篇 §4 的顶点数指数问题](https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/LIPIcs.ICALP.2026.53/LIPIcs.ICALP.2026.53.pdf#page=19)。列出低秩或分块条件结论及方法障碍，没有无条件改进。 |
 | [PSL₂ 的 Nielsen 分支非同余性](https://github.com/zianyan233/psl2-nielsen-noncongruence) · [PDF](https://github.com/zianyan233/psl2-nielsen-noncongruence/blob/v1.0.0/paper/nielsen.pdf) · [Lean](https://github.com/zianyan233/psl2-nielsen-noncongruence/blob/v1.0.0/lean/Conclusion.lean) | [10.5281/zenodo.25146443](https://doi.org/10.5281/zenodo.25146443) | 解答 Chen 在 Annals 2024 §5.6 第 422 页提出的所有分支问题：q≥4 的每个内共轭 Nielsen 分支都非同余；q=2,3 则同余。不涉及绝对 Nielsen 类。 |
 | [有界记忆学习的方阵 SQ 反例](https://github.com/zianyan233/bounded-memory-sq-counterexample) · [PDF](https://github.com/zianyan233/bounded-memory-sq-counterexample/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/bounded-memory-sq-counterexample/blob/v1.0.0/lean/SquareSQ/Growth.lean) | [10.5281/zenodo.25144959](https://doi.org/10.5281/zenodo.25144959) | 反驳 NeurIPS 2020 第 3 页印刷版猜想 1 的必要性方向，采用对称分离矩阵和已知均匀分布。定理 1–2 不受影响。 |
 | [显式二元 DFA 求交的紧空间界](https://github.com/zianyan233/dfa-intersection-tight-space) · [PDF](https://github.com/zianyan233/dfa-intersection-tight-space/blob/v1.1.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/dfa-intersection-tight-space/blob/v1.1.0/lean/Bank.lean) | [10.5281/zenodo.25144961](https://doi.org/10.5281/zenodo.25144961) | 给出可变数量显式完整二元 DFA 求交的紧非确定性空间界和最短见证指数。改进 Wehar §4；不解决 §7 固定 k 的时间问题。 |
