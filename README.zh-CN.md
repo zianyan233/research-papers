@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **86 个独立预印本、研究笔记与 Lean 4 仓库**（73 项理论计算机科学、算法博弈论、组合数学与可计算性 + 13 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **91 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **87 个独立预印本、研究笔记与 Lean 4 仓库**（74 项理论计算机科学、算法博弈论、组合数学与可计算性 + 13 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **92 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（22 篇 · 合计 `68,136` 行代码：13 篇 TCS/AGT/组合 + 9 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（21 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（48 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（49 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [Borda 策略聚合的复杂度](https://github.com/zianyan233/borda-policy-aggregation) · [PDF](https://github.com/zianyan233/borda-policy-aggregation/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/borda-policy-aggregation/blob/v1.0.0/lean/Threshold.lean) | [10.5281/zenodo.25153933](https://doi.org/10.5281/zenodo.25153933) | 解答 [Alamdari–Ebadian–Procaccia，NeurIPS 2024，§6 脚注 5](https://proceedings.neurips.cc/paper_files/paper/2024/file/7e670825a578392891ad40e93931b1e3-Paper-Conference.pdf#page=8)：即使只有两个动作且转移均匀，精确最大化 Borda 评分仍是 NP-hard。Lean 核对归约的代数核心。 |
 | [非质心聚类的两种顺序核心审计法](https://github.com/zianyan233/noncentroid-core-auditing) · [PDF](https://github.com/zianyan233/noncentroid-core-auditing/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/noncentroid-core-auditing/blob/v1.0.0/lean/Audit.lean) | [10.5281/zenodo.25151803](https://doi.org/10.5281/zenodo.25151803) | 解答 [Caragiannis–Micha–Shah，NeurIPS 2024 开放问题 5](https://proceedings.neurips.cc/paper_files/paper/2024/file/220cbc7435d6a56205c87d73d15d9eda-Paper-Conference.pdf#page=9)：给定划分，度量损失下分别以 3 倍、2 倍近似审计平均和最大损失的核心参数，不构造初始划分。 |
 | [带指定交集的置换分解双射](https://github.com/zianyan233/supported-permutation-bijection) · [PDF](https://github.com/zianyan233/supported-permutation-bijection/blob/v1.0.1/paper/main.pdf) · [Lean](https://github.com/zianyan233/supported-permutation-bijection/blob/v1.0.1/lean/Answer.lean#L149) | [10.5281/zenodo.25151743](https://doi.org/10.5281/zenodo.25151743) | 解答 [Karp–Purbhoo 问题 5.24](https://arxiv.org/pdf/2309.04645v2#page=67)（[JAMS 待刊](https://doi.org/10.1090/jams/1087)）：交换两因子的指定循环型，保持乘积、支撑并集与指定交集；不主张高效。 |
 | [列行性质常数 1 的双多项式反例](https://github.com/zianyan233/hartz-column-row-counterexample) · [PDF](https://github.com/zianyan233/hartz-column-row-counterexample/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/hartz-column-row-counterexample/blob/v1.0.0/lean/HartzWitness.lean) | [10.5281/zenodo.25150058](https://doi.org/10.5281/zenodo.25150058) | 否定 [Hartz，Acta Mathematica 231，问题 5.3](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2023/0231/0002/ACTA-2023-0231-0002-a002.pdf#page=40) 的普遍说法：d=4、a=231/100 时列收缩但行不收缩。非全参数分类；解析空间对应由正文证明。 |
