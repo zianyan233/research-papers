@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **73 个独立预印本、研究笔记与 Lean 4 仓库**（63 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **77 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **74 个独立预印本、研究笔记与 Lean 4 仓库**（64 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **78 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（22 篇 · 合计 `68,136` 行代码：13 篇 TCS/AGT/组合 + 9 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（21 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（35 项）**：下表三十五项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（36 项）**：下表三十六项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [带标签生成树的循环枢轴格雷码及其随机访问](https://github.com/zianyan233/cayley-pivot-random-access) · [PDF](https://github.com/zianyan233/cayley-pivot-random-access/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/cayley-pivot-random-access/blob/v1.0.0/lean/Cayley.lean) | [10.5281/zenodo.25142719](https://doi.org/10.5281/zenodo.25142719) | 回应 SICOMP 2024 §9 的完全图生成树索引目标：给出循环枢轴顺序及其同序多项式时间排名和反排名。不是第一个枢轴次序，也不为 GenG 的指定次序索引。 |
 | [底图未知时的在线图平衡](https://github.com/zianyan233/unknown-base-iid-graph-balancing) · [PDF](https://github.com/zianyan233/unknown-base-iid-graph-balancing/blob/v1.1.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/unknown-base-iid-graph-balancing/blob/v1.1.0/lean/HiddenBase.lean) | [v1.1 DOI](https://doi.org/10.5281/zenodo.25142424) · [v1.0 DOI](https://doi.org/10.5281/zenodo.25142002) | FOCS 2026 §6 方向 2：对底图未知的独立同分布模型给出 Ω(√log n) 的竞争比下界，排除 O(log log n) 保证。未解基于样本的 AOS 分支，也不处理 T = n 的特例。修订版 §6 记录三种 AOS 尝试及其卡点。 |
 | [多跟随者贝叶斯 Stackelberg 博弈中的隐藏奇偶性](https://github.com/zianyan233/stackelberg-hidden-parities) · [PDF](https://github.com/zianyan233/stackelberg-hidden-parities/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/stackelberg-hidden-parities/blob/v1.0.0/lean/HiddenParity/Rate.lean) | [10.5281/zenodo.25140879](https://doi.org/10.5281/zenodo.25140879) | 回答 ICLR 2026 §5 的动作反馈问题：在一般联合类型分布下，即使收益已知，也不存在对博弈规模只有多项式依赖的统一平方根遗憾界。未处理独立类型。 |
 | [均匀列表生成不具有分解性质](https://github.com/zianyan233/uniform-list-generation-hierarchy) · [PDF](https://github.com/zianyan233/uniform-list-generation-hierarchy/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/uniform-list-generation-hierarchy/blob/v1.0.0/lean/Hierarchy.lean) | [10.5281/zenodo.25139958](https://doi.org/10.5281/zenodo.25139958) | 回答 COLT 2026 §5 列表生成两问：用剩余语言的最小击中集给出精确阈值；对每个 k≥2，构造一元正规语言族，无法用有限多个猜测数小于 k 的类覆盖。不主张语言识别速率结论。 |
