@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **69 个独立预印本、研究笔记与 Lean 4 仓库**（59 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **72 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **70 个独立预印本、研究笔记与 Lean 4 仓库**（60 项理论计算机科学、算法博弈论、组合数学与可计算性 + 10 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **73 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（22 篇 · 合计 `68,136` 行代码：13 篇 TCS/AGT/组合 + 9 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（21 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（31 项）**：下表三十一项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（32 项）**：下表三十二项研究的主论证已通过 Lean 验证，下表明确区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [位置公平与纳什最优分配的不稳定性](https://github.com/zianyan233/aaai-position-fair-allocation) · [PDF](https://github.com/zianyan233/aaai-position-fair-allocation/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/aaai-position-fair-allocation/blob/v1.0.0/lean/Selector.lean) | [10.5281/zenodo.25139864](https://doi.org/10.5281/zenodo.25139864) | 回答 AAAI 2026 §7 两问：三人情形下，两份纳什最优分配的差距可能需要删任意多件才能消除；存在保持估值独立缩放不变的 PEF1 规则，始终给出 EF1 且帕累托最优的整数分配。不主张多项式时间。 |
 | [一个末位例外使带类型的 Max SMTI 成为 W[1]-hard](https://github.com/zianyan233/typed-smti-bottom-exception-hardness) · [PDF](https://github.com/zianyan233/typed-smti-bottom-exception-hardness/blob/main/paper/main.pdf) · [Lean](https://github.com/zianyan233/typed-smti-bottom-exception-hardness/blob/main/lean/Reduction.lean) | [10.5281/zenodo.25122947](https://doi.org/10.5281/zenodo.25122947) | 解决 Dagstuhl 25342 §4.6 的末位例外分支：即使只有女方可把至多一名原本可接受的对象降至末位，按两侧类型总数参数化仍是 W[1]-hard。未分类其他例外模型。 |
 | [一一归约：给出函数图与给出程序索引的差异](https://github.com/zianyan233/weihrauch-index-set-separation) · [v1.1 PDF](https://github.com/zianyan233/weihrauch-index-set-separation/blob/main/paper/main.pdf) · [图任务等价](https://github.com/zianyan233/weihrauch-index-set-separation/blob/main/lean/ProductiveEquivalence.lean) · [严格分离](https://github.com/zianyan233/weihrauch-index-set-separation/blob/main/lean/Separation.lean) | [v1.1 DOI](https://doi.org/10.5281/zenodo.25124816) · [v1.0 DOI](https://doi.org/10.5281/zenodo.25122960) | 回答 Dagstuhl 25131 §4.5 两问。在以生产函数的可计算特征图为输出的定义下，IndProd 和 IndRed 强 Weihrauch 等价；而 IndRed 在普通 Weihrauch 度下严格弱于输出程序索引的版本。 |
 
