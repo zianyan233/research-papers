@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **95 个独立预印本、研究笔记与 Lean 4 仓库**（78 项理论计算机科学、算法博弈论、组合数学与可计算性 + 17 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **100 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **102 个独立预印本、研究笔记与 Lean 4 仓库**（82 项理论计算机科学、算法博弈论、组合数学与可计算性 + 20 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **107 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（56 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（63 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,13 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [Analytic convergence of the symmetric-group KP series](https://github.com/zianyan233/analytic-symmetric-group-kp/releases/tag/v1.0.0) | [10.5281/zenodo.25216030](https://doi.org/10.5281/zenodo.25216030) | [JAMS (to appear) · Karp–Purbhoo, §5.5, Problem 5.26, arXiv v2 p. 68](https://arxiv.org/pdf/2309.04645v2#page=68). 给出解析 KP 恒等式、正则 Schatten 范数的精确收敛条件及标量 Wronskian 实现。三项 Lean 检查仅覆盖有限排列分支计数。 |
+| [Clique sums and planar duality for inverse powers of spanning-tree polynomials](https://github.com/zianyan233/scott-sokal-clique-duality/releases/tag/v1.0.0) | [10.5281/zenodo.25216004](https://doi.org/10.5281/zenodo.25216004) | [Acta Mathematica · Scott–Sokal, §7.1 remarks (1)–(2), pp. 376–377](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf#page=54). 证明任意阶团和封闭，并给出大于 1 的非半整数指数下平面对偶失效的反例。34 项 Lean 检查覆盖抽象有限差分和八面体证书。 |
+| [Batch learnability separates the current and prefix protocols in smoothed online classification](https://github.com/zianyan233/smoothed-online-current-prefix/releases/tag/v1.0.0) | [10.5281/zenodo.25215998](https://doi.org/10.5281/zenodo.25215998) | [NeurIPS 2024 · Raman–Subedi–Tewari, §2.1, pp. 3–4](https://proceedings.neurips.cc/paper_files/paper/2024/file/7ddf0b49a46f57b8d7835e942c45f7fe-Paper-Conference.pdf#page=3). 在明确的可测性条件下证明当前输入标注的次线性遗憾；前缀标注的可实现反例给出 T/2 下界。七项 Lean 检查覆盖两组有限引理。 |
+| [Constant-Accuracy Hardness of Constrained Correlated Equilibria](https://github.com/zianyan233/constrained-correlated-equilibria-constant-hardness/releases/tag/v1.0.0) | [10.5281/zenodo.25215994](https://doi.org/10.5281/zenodo.25215994) | [NeurIPS 2025 · Bernasconi–Castiglioni–Celli–Farina, §3.2, p. 8](https://arxiv.org/pdf/2506.01899v2#page=8). 对每人两动作、至多两个成本约束的受限 CE/CCE，证明常数精度 PPAD-hard；三项 Lean 检查覆盖误差传递。 |
+| [A Strictly Better-Than-Two Approximation for Convex Triangulation Flip Distance](https://github.com/zianyan233/convex-flip-distance-subtwo/releases/tag/v1.0.0) | [10.5281/zenodo.25215990](https://doi.org/10.5281/zenodo.25215990) | [FOCS 2026 · Joseph Dorfer, §2, p. 5](https://arxiv.org/pdf/2602.22874v2#page=5). 给出无约束凸多边形三角剖分翻转距离严格小于 2 的确定性近似算法；Lean 核对六项局部门结构和算术。 |
+| [Infinitely many finite deficient places for a fixed modular multiplier](https://github.com/zianyan233/modular-deficient-places/releases/tag/v1.0.0) | [10.5281/zenodo.25215986](https://doi.org/10.5281/zenodo.25215986) | [JAMS · Calegari–Dimitrov–Tang, §7.4.8, p. 695](https://math.uchicago.edu/~fcale/papers/UDC.pdf#page=69). 构造一个有无穷多个有限缺陷位置的固定模乘子；33 项 Lean 检查覆盖系数算术，解析提升见正文。 |
+| [Fixed-Parameter Algorithms for Non-Clashing Teaching on Bounded-Treewidth Incidence Graphs](https://github.com/zianyan233/nctd-treewidth-fpt/releases/tag/v1.0.0) | [10.5281/zenodo.25215983](https://doi.org/10.5281/zenodo.25215983) | [ICLR 2026 · Bhore–Khazaliya–Mc Inerney, §5, p. 10](https://proceedings.iclr.cc/paper_files/paper/2026/file/b47c9f5cdfaad52e14f6d6fbb4553719-Paper-Conference.pdf#page=10). 回答闭邻域类有界树宽下的两个教学维数问题；五项有限 Lean 检查，完整算法证明在正文。 |
 | [同时无限乘积集的二面体反例](https://github.com/zianyan233/dihedral-two-order-sumset-counterexample/releases/tag/v1.0.0) | [10.5281/zenodo.25202613](https://doi.org/10.5281/zenodo.25202613) | 否定解答 [JAMS 原论文 §8.3 第 8.7 问](https://par.nsf.gov/servlets/purl/10501685#page=44)：无限二面体群中构造双侧 Følner 密度为 1/4 的集合；若两个次序的乘积都在其中，至少一个因子有限。反例已在 Lean 4 中验证。 |
 | [Greenfeld–Tao 铺砌的可辨识替换结构](https://github.com/zianyan233/greenfeld-tao-recognizable-substitution/releases/tag/v1.0.0) | [10.5281/zenodo.25202308](https://doi.org/10.5281/zenodo.25202308) | 解答[《数学年刊》原论文 §10.6 第 10.9 问](https://arxiv.org/pdf/2211.15847v3#page=48)：按所引用的替换铺砌意义，构造一个由原瓦片铺成且可辨识的分层实例。Lean 核对有限进位递推，不声称对原形状作几何膨胀。 |
 | [射影平面关联图的亚线性查询局部测试](https://github.com/zianyan233/projective-plane-local-testing/releases/tag/v1.0.0) | [10.5281/zenodo.25200658](https://doi.org/10.5281/zenodo.25200658) | 解答[《数学年刊》原论文第 548 页问题 5.6](https://math.huji.ac.il/~alexlub/PAPERS/Good%20Locally%20Testable%20Codes.pdf#page=38)：每个充分大阶数的有限射影平面，构造最坏 O(n^(8/9)) 查询、相对全局汉明距离保证为 1/2 的测试器。Lean 核对有限割不等式与奇偶测试核心，不涉及问题 5.5 或常数查询。 |
