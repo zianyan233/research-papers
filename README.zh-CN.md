@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **92 个独立预印本、研究笔记与 Lean 4 仓库**（77 项理论计算机科学、算法博弈论、组合数学与可计算性 + 15 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **97 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **93 个独立预印本、研究笔记与 Lean 4 仓库**（78 项理论计算机科学、算法博弈论、组合数学与可计算性 + 15 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **98 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（53 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（54 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [射影平面关联图的亚线性查询局部测试](https://github.com/zianyan233/projective-plane-local-testing/releases/tag/v1.0.0) | [10.5281/zenodo.25200658](https://doi.org/10.5281/zenodo.25200658) | 解答[《数学年刊》原论文第 548 页问题 5.6](https://math.huji.ac.il/~alexlub/PAPERS/Good%20Locally%20Testable%20Codes.pdf#page=38)：每个充分大阶数的有限射影平面，构造最坏 O(n^(8/9)) 查询、相对全局汉明距离保证为 1/2 的测试器。Lean 核对有限割不等式与奇偶测试核心，不涉及问题 5.5 或常数查询。 |
 | [二元移位中非渐进的算术轨道极限](https://github.com/zianyan233/nonprogressive-orbit-limit) · [PDF](https://github.com/zianyan233/nonprogressive-orbit-limit/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/nonprogressive-orbit-limit/blob/v1.0.0/lean/FixedDirac.lean#L167) | [10.5281/zenodo.25172825](https://doi.org/10.5281/zenodo.25172825) | 回答 [Kra–Moreira–Richter–Robertson，Inventiones mathematicae 243（2026），§4.1](https://link.springer.com/content/pdf/10.1007/s00222-025-01371-8.pdf#page=11) 式 (4.1) 后的未编号问题：原始联合轨道极限不必是 progressive。Lean 核验点质量反例；满支撑的 Bernoulli 反例由预印本证明。 |
 | [颜色细化区分图的固定加性差距](https://github.com/zianyan233/colour-refinement-constant-gap) · [PDF](https://github.com/zianyan233/colour-refinement-constant-gap/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/colour-refinement-constant-gap/tree/v1.0.0/lean) | [10.5281/zenodo.25161099](https://doi.org/10.5281/zenodo.25161099) | 解答 [Kiefer–de Mel，SODA 2026，§8](https://arxiv.org/pdf/2510.20802v1#page=39) 的固定差距问题：对每个 n≥81，构造两张 n 顶点简单图，恰在第 n−66 轮首次被区分。Lean 4.33.1 核验构造与首次区分定理，不声称 66 最优。 |
 | [校准细化可使所有纯均衡的收入与福利下降](https://github.com/zianyan233/calibrated-pacing-selection) · [PDF](https://github.com/zianyan233/calibrated-pacing-selection/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/calibrated-pacing-selection/tree/v1.0.0/lean) | [10.5281/zenodo.25156454](https://doi.org/10.5281/zenodo.25156454) | 回答 [Badanidiyuru，ICML 2026，附录 C 第 5 问](https://raw.githubusercontent.com/mlresearch/v306/main/assets/badanidiyuru26a/badanidiyuru26a.pdf#page=18)的均衡选择部分：在三广告商、三用户的无预算一价 MAX-CPA 例子中，校准细化使任意纯均衡选择下的收入与福利均严格下降；另给出有限 K 的尖锐福利下界。不声称普遍存在纯均衡。 |
