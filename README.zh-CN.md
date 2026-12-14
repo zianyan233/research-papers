@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **94 个独立预印本、研究笔记与 Lean 4 仓库**（78 项理论计算机科学、算法博弈论、组合数学与可计算性 + 16 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **99 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **95 个独立预印本、研究笔记与 Lean 4 仓库**（78 项理论计算机科学、算法博弈论、组合数学与可计算性 + 17 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **100 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（55 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（56 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [同时无限乘积集的二面体反例](https://github.com/zianyan233/dihedral-two-order-sumset-counterexample/releases/tag/v1.0.0) | [10.5281/zenodo.25202613](https://doi.org/10.5281/zenodo.25202613) | 否定解答 [JAMS 原论文 §8.3 第 8.7 问](https://par.nsf.gov/servlets/purl/10501685#page=44)：无限二面体群中构造双侧 Følner 密度为 1/4 的集合；若两个次序的乘积都在其中，至少一个因子有限。反例已在 Lean 4 中验证。 |
 | [Greenfeld–Tao 铺砌的可辨识替换结构](https://github.com/zianyan233/greenfeld-tao-recognizable-substitution/releases/tag/v1.0.0) | [10.5281/zenodo.25202308](https://doi.org/10.5281/zenodo.25202308) | 解答[《数学年刊》原论文 §10.6 第 10.9 问](https://arxiv.org/pdf/2211.15847v3#page=48)：按所引用的替换铺砌意义，构造一个由原瓦片铺成且可辨识的分层实例。Lean 核对有限进位递推，不声称对原形状作几何膨胀。 |
 | [射影平面关联图的亚线性查询局部测试](https://github.com/zianyan233/projective-plane-local-testing/releases/tag/v1.0.0) | [10.5281/zenodo.25200658](https://doi.org/10.5281/zenodo.25200658) | 解答[《数学年刊》原论文第 548 页问题 5.6](https://math.huji.ac.il/~alexlub/PAPERS/Good%20Locally%20Testable%20Codes.pdf#page=38)：每个充分大阶数的有限射影平面，构造最坏 O(n^(8/9)) 查询、相对全局汉明距离保证为 1/2 的测试器。Lean 核对有限割不等式与奇偶测试核心，不涉及问题 5.5 或常数查询。 |
 | [二元移位中非渐进的算术轨道极限](https://github.com/zianyan233/nonprogressive-orbit-limit) · [PDF](https://github.com/zianyan233/nonprogressive-orbit-limit/blob/v1.0.0/paper/main.pdf) · [Lean](https://github.com/zianyan233/nonprogressive-orbit-limit/blob/v1.0.0/lean/FixedDirac.lean#L167) | [10.5281/zenodo.25172825](https://doi.org/10.5281/zenodo.25172825) | 回答 [Kra–Moreira–Richter–Robertson，Inventiones mathematicae 243（2026），§4.1](https://link.springer.com/content/pdf/10.1007/s00222-025-01371-8.pdf#page=11) 式 (4.1) 后的未编号问题：原始联合轨道极限不必是 progressive。Lean 核验点质量反例；满支撑的 Bernoulli 反例由预印本证明。 |
