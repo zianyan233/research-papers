@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **115 个独立预印本、研究笔记与 Lean 4 仓库**（93 项理论计算机科学、算法博弈论、组合数学与可计算性 + 22 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **120 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **116 个独立预印本、研究笔记与 Lean 4 仓库**（94 项理论计算机科学、算法博弈论、组合数学与可计算性 + 22 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **121 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（76 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（77 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [有向低秩 MSO 的切片多项式时间算法](https://github.com/zianyan233/directed-low-rank-mso/releases/tag/v1.0.0) | [10.5281/zenodo.25225125](https://doi.org/10.5281/zenodo.25225125) | [LICS 2026 · Bojańczyk et al., Low Rank MSO, §7, Question 28, p. 22:19](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.22/LIPIcs.LICS.2026.22.pdf#page=19). 原文模型下，每条固定句子可在多项式时间判定，指数允许依赖句子。Lean 核验七项编码和语义归约结论，不含外部复杂度定理。 |
 | [一个非弱周期的立方体铺砌](https://github.com/zianyan233/greenfeld-tao-non-weakly-periodic-tiling/releases/tag/v1.0.0) | [10.5281/zenodo.25224782](https://doi.org/10.5281/zenodo.25224782) | [Annals of Mathematics 2024 · Greenfeld and Tao, §10.5, Question 10.7](https://arxiv.org/pdf/2211.15847v3#page=48). 单位重数的立方体铺砌可以不是弱周期的；Lean 核验三维存在性，高维推广见论文。同一砖块也有完全周期的铺砌。 |
 | [广义单调局部搜索的确定性采样](https://github.com/zianyan233/derandomized-monotone-local-search/releases/tag/v1.0.0) | [10.5281/zenodo.25224543](https://doi.org/10.5281/zenodo.25224543) | [SODA 2026 · Doron-Arad, Kulik and Shachnai, full version §6, “Monotone Local Search”, p. 31 (PDF p. 33)](https://arxiv.org/pdf/2412.02217v2#page=33). 用指数空间保留原时间界（含预处理）；扩展过程也确定时，才得到完全确定的算法。Lean 核验六项有限结论。 |
 | [两个寄存器的非有理 Parikh 像](https://github.com/zianyan233/two-register-irrational-parikh/releases/tag/v1.0.0) | [10.5281/zenodo.25224299](https://doi.org/10.5281/zenodo.25224299) | [LICS 2026 · Yoav Danieli, §7, p. 35:24, rationality with two registers](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.35/LIPIcs.LICS.2026.35.pdf#page=24). 给出同一反例语言的两寄存器自动机与文法。Lean 核验五项计数与匹配引理，不比较两类模型整体。 |
