@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **102 个独立预印本、研究笔记与 Lean 4 仓库**（82 项理论计算机科学、算法博弈论、组合数学与可计算性 + 20 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **107 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **104 个独立预印本、研究笔记与 Lean 4 仓库**（84 项理论计算机科学、算法博弈论、组合数学与可计算性 + 20 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **109 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（63 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（65 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,8 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [以带阈值的删除递推精确计算多样性](https://github.com/zianyan233/exact-axiomatic-diversity/releases/tag/v1.0.0) | [10.5281/zenodo.25217034](https://doi.org/10.5281/zenodo.25217034) | [ICML 2025 · Mironov–Prokhorenkova, §6, p. 8](https://arxiv.org/pdf/2410.14556#page=8). 在原文完整定义域满足三条公理；对显式有理数输入给出确定性多项式时间精确算法。Lean 核对 16 项有限删除与算术结论，不声称数值稳定。 |
+| [随机三角模型中香农共同熵的分位数公式](https://github.com/zianyan233/common-entropy-conditional-quantiles/releases/tag/v1.0.0) | [10.5281/zenodo.25217036](https://doi.org/10.5281/zenodo.25217036) | [NeurIPS 2020 · Kocaoglu et al., §3, Conjecture 1, p. 6](https://proceedings.neurips.cc/paper_files/paper/2020/file/cae7115f44837c806c9b23ed00a1a28a-Paper.pdf#page=6). 反驳潜变量支撑可增长时的通用常数下界，并给出条件分位数的一阶公式及成立的子类。Lean 核对 18 项有限与标量结论，不含完整渐近证明。 |
 | [Analytic convergence of the symmetric-group KP series](https://github.com/zianyan233/analytic-symmetric-group-kp/releases/tag/v1.0.0) | [10.5281/zenodo.25216030](https://doi.org/10.5281/zenodo.25216030) | [JAMS (to appear) · Karp–Purbhoo, §5.5, Problem 5.26, arXiv v2 p. 68](https://arxiv.org/pdf/2309.04645v2#page=68). 给出解析 KP 恒等式、正则 Schatten 范数的精确收敛条件及标量 Wronskian 实现。三项 Lean 检查仅覆盖有限排列分支计数。 |
 | [Clique sums and planar duality for inverse powers of spanning-tree polynomials](https://github.com/zianyan233/scott-sokal-clique-duality/releases/tag/v1.0.0) | [10.5281/zenodo.25216004](https://doi.org/10.5281/zenodo.25216004) | [Acta Mathematica · Scott–Sokal, §7.1 remarks (1)–(2), pp. 376–377](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6797-11511_2014_Article_121.pdf#page=54). 证明任意阶团和封闭，并给出大于 1 的非半整数指数下平面对偶失效的反例。34 项 Lean 检查覆盖抽象有限差分和八面体证书。 |
 | [Batch learnability separates the current and prefix protocols in smoothed online classification](https://github.com/zianyan233/smoothed-online-current-prefix/releases/tag/v1.0.0) | [10.5281/zenodo.25215998](https://doi.org/10.5281/zenodo.25215998) | [NeurIPS 2024 · Raman–Subedi–Tewari, §2.1, pp. 3–4](https://proceedings.neurips.cc/paper_files/paper/2024/file/7ddf0b49a46f57b8d7835e942c45f7fe-Paper-Conference.pdf#page=3). 在明确的可测性条件下证明当前输入标注的次线性遗憾；前缀标注的可实现反例给出 T/2 下界。七项 Lean 检查覆盖两组有限引理。 |
