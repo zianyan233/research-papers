@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **119 个独立预印本、研究笔记与 Lean 4 仓库**（97 项理论计算机科学、算法博弈论、组合数学与可计算性 + 22 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **124 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **120 个独立预印本、研究笔记与 Lean 4 仓库**（97 项理论计算机科学、算法博弈论、组合数学与可计算性 + 23 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **125 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（80 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（81 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [投影压力变分公式的奇异情形障碍](https://github.com/zianyan233/singular-self-affine-projected-pressure/releases/tag/v1.0.0) | [10.5281/zenodo.25226059](https://doi.org/10.5281/zenodo.25226059) | [Inventiones mathematicae 2026 · Morris–Sert, §2, Contextual Remark 3 (PDF p. 13), and Theorem 1(b), equation (2.5) (PDF p. 11)](https://wrap.warwick.ac.uk/id/eprint/202458/1/Morris_et_al-2026-Inventiones_mathematicae.pdf#page=13). 两枚奇异压缩给出原公式在 1/2 < s ≤ 1 的严格差距。这不影响可逆情形，也不排除另一种奇异系统变分公式。Lean 核验 s = 1 的严格差距。 |
 | [有界位移下的语言识别](https://github.com/zianyan233/m-bounded-language-identification/releases/tag/v1.0.0) | [10.5281/zenodo.25225730](https://doi.org/10.5281/zenodo.25225730) | [COLT 2026 · Mehrotra, Velegkas, Yu and Zhou, Appendix D.1, p. 46, before Theorem 37](https://raw.githubusercontent.com/mlresearch/v336/main/assets/mehrotra26a/mehrotra26a.pdf#page=46). 用有限可辨识证据刻画完整、无噪声的有界位移语言识别，区分是否计入重复样本两种计时方式。Lean 核验无限序列刻画；有效算法见论文。 |
 | [可区分迹着色所需颜色数无上界](https://github.com/zianyan233/trace-palette-unbounded-lower-bound/releases/tag/v1.0.0) | [10.5281/zenodo.25225552](https://doi.org/10.5281/zenodo.25225552) | [COLT 2026 · Moses Charikar, Jon Kleinberg and Chirag Pabbaraju, §5, p. 13, second open problem](https://raw.githubusercontent.com/mlresearch/v336/main/assets/charikar26b/charikar26b.pdf#page=13). 在有限字母表上，所需颜色数不存在统一有限上界，有限星型语言族已足以证明。Lean 核验定性无界，附加定量估计见论文。 |
 | [可自我一致化的可数序数共终选择器](https://github.com/zianyan233/self-uniformising-cofinal-selector/releases/tag/v0.1.0) | [10.5281/zenodo.25225346](https://doi.org/10.5281/zenodo.25225346) | [LICS 2026 · Colcombet–Rabinovich, §6, Open Question 2 (p. 30:20)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/html/LIPIcs.LICS.2026.30/LIPIcs.LICS.2026.30.html#Thmopenquestion2). 给出一个使其自身单子二阶扩展具有一致化性质的共终选择器；只回答存在性，不涉及判定问题。Lean 核验编码与最小见证引理。 |
