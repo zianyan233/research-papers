@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **110 个独立预印本、研究笔记与 Lean 4 仓库**（90 项理论计算机科学、算法博弈论、组合数学与可计算性 + 20 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **115 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **111 个独立预印本、研究笔记与 Lean 4 仓库**（90 项理论计算机科学、算法博弈论、组合数学与可计算性 + 21 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **116 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（71 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（72 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [单侧 Følner 密度与无限乘积集](https://github.com/zianyan233/one-sided-folner-product-sets/releases/tag/v1.0.0) | [10.5281/zenodo.25223797](https://doi.org/10.5281/zenodo.25223797) | [JAMS 2024 · Kra–Moreira–Richter–Robertson, §8.3, Question 8.8](https://par.nsf.gov/servlets/purl/10501685#page=44). 单侧条件各自足够，当且仅当 FC 中心的指数有限。Lean 以已发表的双侧定理为显式输入核验分类。 |
 | [遗憾匹配首轮决定均衡选择](https://github.com/zianyan233/regret-matching-equilibrium-selection/releases/tag/v1.0.0) | [10.5281/zenodo.25223342](https://doi.org/10.5281/zenodo.25223342) | [ICML 2025 · Ju et al., §3.2, Conjecture 3.1](https://raw.githubusercontent.com/mlresearch/v267/main/assets/ju25b/ju25b.pdf#page=4). 三动作博弈从不同初始策略收敛到不同均衡。反驳与初始化无关的解读，不否定单条轨迹收敛。Lean 核验核心计算。 |
 | [比例公平聚类的精确配额阈值](https://github.com/zianyan233/ac-pfc-quota-threshold/releases/tag/v1.0.0) | [10.5281/zenodo.25222842](https://doi.org/10.5281/zenodo.25222842) | [AAMAS 2026 · Kalayci–Kempe, §5, p. 789](https://ifaamas.org/Proceedings/aamas2026/pdfs/VKHN5660.pdf#page=8). 联盟规模乘子介于 1 和 2 时，近似核心不能保证任意有限的比例公平聚类因子；固定规模时，两种向上取整的配额相同当且仅当存在有限保证。 |
 | [识别图夹层问题是否为 CSP 不可判定](https://github.com/zianyan233/graph-sandwich-csp-undecidable/releases/tag/v1.0.0) | [10.5281/zenodo.25222656](https://doi.org/10.5281/zenodo.25222656) | [SODA 2026 · Bodirsky–Guzmán-Pro, full version §10](https://arxiv.org/html/2510.09128v2#S10). 从有限集诱导禁图识别图夹层决策语言是否等于固定二色边模板的 CSP 不可判定，即使禁图均为点可区分图；Lean 核对局部构造与转移。 |
