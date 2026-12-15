@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **113 个独立预印本、研究笔记与 Lean 4 仓库**（92 项理论计算机科学、算法博弈论、组合数学与可计算性 + 21 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **118 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **114 个独立预印本、研究笔记与 Lean 4 仓库**（93 项理论计算机科学、算法博弈论、组合数学与可计算性 + 21 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **119 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（74 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（75 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [广义单调局部搜索的确定性采样](https://github.com/zianyan233/derandomized-monotone-local-search/releases/tag/v1.0.0) | [10.5281/zenodo.25224543](https://doi.org/10.5281/zenodo.25224543) | [SODA 2026 · Doron-Arad, Kulik and Shachnai, full version §6, “Monotone Local Search”, p. 31 (PDF p. 33)](https://arxiv.org/pdf/2412.02217v2#page=33). 用指数空间保留原时间界（含预处理）；扩展过程也确定时，才得到完全确定的算法。Lean 核验六项有限结论。 |
 | [两个寄存器的非有理 Parikh 像](https://github.com/zianyan233/two-register-irrational-parikh/releases/tag/v1.0.0) | [10.5281/zenodo.25224299](https://doi.org/10.5281/zenodo.25224299) | [LICS 2026 · Yoav Danieli, §7, p. 35:24, rationality with two registers](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.35/LIPIcs.LICS.2026.35.pdf#page=24). 给出同一反例语言的两寄存器自动机与文法。Lean 核验五项计数与匹配引理，不比较两类模型整体。 |
 | [正的强有限状态维数可放大至任意接近 1](https://github.com/zianyan233/finite-state-strong-dimension-extraction/releases/tag/v1.0.0) | [10.5281/zenodo.25224009](https://doi.org/10.5281/zenodo.25224009) | [LICS 2026 · Subin Pulari and Akhil S, §5, p. 78:24, strong-dimension extraction question](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.78/LIPIcs.LICS.2026.78.pdf#page=24). 任意正强维数可放大到任意小于 1 的目标；零维端点单独处理。Lean 核验最终速率的放大定理。 |
 | [单侧 Følner 密度与无限乘积集](https://github.com/zianyan233/one-sided-folner-product-sets/releases/tag/v1.0.0) | [10.5281/zenodo.25223797](https://doi.org/10.5281/zenodo.25223797) | [JAMS 2024 · Kra–Moreira–Richter–Robertson, §8.3, Question 8.8](https://par.nsf.gov/servlets/purl/10501685#page=44). 单侧条件各自足够，当且仅当 FC 中心的指数有限。Lean 以已发表的双侧定理为显式输入核验分类。 |
