@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **107 个独立预印本、研究笔记与 Lean 4 仓库**（87 项理论计算机科学、算法博弈论、组合数学与可计算性 + 20 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **112 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **108 个独立预印本、研究笔记与 Lean 4 仓库**（88 项理论计算机科学、算法博弈论、组合数学与可计算性 + 20 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **113 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（68 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（69 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [识别图夹层问题是否为 CSP 不可判定](https://github.com/zianyan233/graph-sandwich-csp-undecidable/releases/tag/v1.0.0) | [10.5281/zenodo.25222656](https://doi.org/10.5281/zenodo.25222656) | [SODA 2026 · Bodirsky–Guzmán-Pro, full version §10](https://arxiv.org/html/2510.09128v2#S10). 从有限集诱导禁图识别图夹层决策语言是否等于固定二色边模板的 CSP 不可判定，即使禁图均为点可区分图；Lean 核对局部构造与转移。 |
 | [具有可判定等价性的非特殊乘积规则](https://github.com/zianyan233/nonspecial-product-decidable-equivalence/releases/tag/v1.0.0) | [10.5281/zenodo.25222442](https://doi.org/10.5281/zenodo.25222442) | [LICS 2026 · Clemente, §6, first non-special product challenge](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.29/LIPIcs.LICS.2026.29.pdf#page=20). 构造一个非特殊乘积规则，其有限级数严格包含有理级数，且自动机等价性可判定；不是相邻的不可判定性问题。 |
 | [锦标赛中奇数规模反转与弧连通性](https://github.com/zianyan233/tournament-inversions-arc-connectivity/releases/tag/v1.0.0) | [10.5281/zenodo.25222208](https://doi.org/10.5281/zenodo.25222208) | [MFCS 2026 · Hörsch–Picasarri-Arrieta, Question 17](https://drops.dagstuhl.de/storage/00lipics/lipics-vol386-mfcs2026/html/LIPIcs.MFCS.2026.52/LIPIcs.MFCS.2026.52.html#Thmtheorem17). 六顶点反例的底图最小割为 5，但任意序列的三顶点反转都无法使其达到 2 弧强连通。Lean 核对该存在性反例；一般锦标赛阈值见正文。 |
 | [两张近线性规模 DAG 精确保留有向平面距离](https://github.com/zianyan233/exact-planar-dag-covers/releases/tag/v1.0.0) | [10.5281/zenodo.25221979](https://doi.org/10.5281/zenodo.25221979) | [ESA 2026 · Bhore et al., §7, item 4](https://drops.dagstuhl.de/storage/00lipics/lipics-vol388-esa2026/html/LIPIcs.ESA.2026.94/LIPIcs.ESA.2026.94.html#S7). 对任意正权有向平面图构造两张 Steiner DAG，总计 O(n log(2+n)) 条边和 O(n) 个顶点。回答近线性存在性，不确定最优边数；38 项 Lean 核查只覆盖抽象路由与有限计数。 |
