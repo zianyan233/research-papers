@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **130 个独立预印本、研究笔记与 Lean 4 仓库**（104 项理论计算机科学、算法博弈论、组合数学与可计算性 + 26 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **135 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **136 个独立预印本、研究笔记与 Lean 4 仓库**（109 项理论计算机科学、算法博弈论、组合数学与可计算性 + 27 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **141 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（91 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（97 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,12 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [不带加性误差的相对智能学习](https://github.com/zianyan233/relatively-smart-zero-slack/releases/tag/v1.0.0) | [10.5281/zenodo.25265349](https://doi.org/10.5281/zenodo.25265349) | [COLT 2026 · Dughmi–Pour, §2, Definition 2.5, footnote 4 (PDF p. 6)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/dughmi26a/dughmi26a.pdf#page=6). 对无分布假设的可实现二分类学习给出纯乘性保证，包括认证误差为零的情形。Lean 核验编码、传递与尾界，所需概率前提见正文。 |
+| [公平贪心捕获法的失真何时高于均匀抽签](https://github.com/zianyan233/sortition-fair-greedy-distortion-separation/releases/tag/v1.0.0) | [10.5281/zenodo.25265346](https://doi.org/10.5281/zenodo.25265346) | [ICML 2024 · Ioannis Caragiannis, Evi Micha and Jannik Peters, §8, p. 9, ex-ante comparison](https://raw.githubusercontent.com/mlresearch/v235/main/assets/caragiannis24a/caragiannis24a.pdf#page=9). 用 6 人、3 席、9 选项的实例分离两种方法。Lean 核验见证与均匀抽签上界 1919/960；更强的 126/65 见正文。 |
+| [具有负特征值的团极值模型](https://github.com/zianyan233/non-ferromagnetic-clique-maximizing-model/releases/tag/v0.1.0) | [10.5281/zenodo.25265344](https://doi.org/10.5281/zenodo.25265344) | [Inventiones mathematicae 2020 · Sah–Sawhney–Stoner–Zhao, §1.4, converse after Theorem 1.14](https://arxiv.org/pdf/1809.09462v3#page=6). 以固定三自旋模型反驳逆命题，不涉及任意顶点逸度。Lean 核验负二次型与团界，取等条件和最小性见正文。 |
+| [每种固定训练分布下 PQ 学习与 TDS 学习的等价性](https://github.com/zianyan233/fixed-reference-tds-pq-equivalence/releases/tag/v1.0.0) | [10.5281/zenodo.25265340](https://doi.org/10.5281/zenodo.25265340) | [COLT 2026 · Klivans et al., Discussion, fixed-reference PQ/TDS, p. 4034 (PDF p. 13)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/patel26a/patel26a.pdf#page=13). 在可实现样本模型下，对固定训练分布证明从 TDS 到 PQ 的归约。Lean 核验总体量与计数引理，采样和多项式时间归约见正文。 |
+| [全局充分决策数据集的不可近似性](https://github.com/zianyan233/global-sdd-inapproximability/releases/tag/v1.0.0) | [10.5281/zenodo.25265319](https://doi.org/10.5281/zenodo.25265319) | [COLT 2026 · Ye, Amin and Özdağlar, §7, global SDD approximation, p. 6935 (PDF p. 12)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/ye26a/ye26a.pdf#page=12). 除非 P = NP，否则对任意固定 0 < ε < 1，不存在多项式时间 d^(1−ε) 近似算法。Lean 核验 3-CNF 间隙，复杂度与特殊结构归约见正文。 |
+| [两个字母足以使半自动机的统计查询学习困难](https://github.com/zianyan233/binary-semiautomata-sq-hardness/releases/tag/v1.0.0) | [10.5281/zenodo.25265269](https://doi.org/10.5281/zenodo.25265269) | [COLT 2026 · George Giapitzakis, Kimon Fountoulakis, Eshaan Nichani and Jason D. Lee, §7, p. 12, minimal alphabet size](https://raw.githubusercontent.com/mlresearch/v336/main/assets/giapitzakis26a/giapitzakis26a.pdf#page=12). 证明统计查询困难性的最小字母表大小为 2。Lean 核验二元时钟、有限混合下的自适应下界与一元恢复，一般随机性见正文。 |
 | [函数等价的带标注参数可以定义不同的逻辑](https://github.com/zianyan233/cmso-fragment-separation-without-dp/releases/tag/v1.0.0) | [10.5281/zenodo.25264627](https://doi.org/10.5281/zenodo.25264627) | [LICS 2026 · Sau et al., §11, item 2 (p. 80:23), functional equivalence without dp](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.80/LIPIcs.LICS.2026.80.pdf#page=23). 在不含不交路径谓词的 CMSO 中反驳一般蕴涵，不处理两个指定实例。Lean 核验单调性、正向翻译与区分句，逆向翻译见正文。 |
 | [KernelSHAP-IQ 的极限精度矩阵](https://github.com/zianyan233/kernelshap-iq-precision-matrix/releases/tag/v1.0.0) | [10.5281/zenodo.25264603](https://doi.org/10.5281/zenodo.25264603) | [ICML 2024 · Fumagalli et al., §3.2, p. 6, Conjecture 3.8](https://raw.githubusercontent.com/mlresearch/v235/main/assets/fumagalli24a/fumagalli24a.pdf#page=6). 证明猜想 3.8 的逐项公式，未处理 3.9 的估计量恒等式。Lean 核验可逆性、极限及其元素，收敛速度见正文。 |
 | [用严格次二次规模的割查询求有向图的精确全局最小割](https://github.com/zianyan233/subquadratic-directed-mincut-queries/releases/tag/v1.0.0) | [10.5281/zenodo.25264565](https://doi.org/10.5281/zenodo.25264565) | [arXiv:2607.26630v2 · Bals, Tinca and Nazari, §10 (p. 25)](https://arxiv.org/pdf/2607.26630v2#page=25). 对简单无权有向图，以至少 1−exp(−2) 的概率用 O(n^(11/6) log(2n)) 次查询找到精确最小割。Lean 核验有限推论，不含概率与查询复杂度界。 |
