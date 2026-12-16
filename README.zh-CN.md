@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **124 个独立预印本、研究笔记与 Lean 4 仓库**（99 项理论计算机科学、算法博弈论、组合数学与可计算性 + 25 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **129 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **125 个独立预印本、研究笔记与 Lean 4 仓库**（100 项理论计算机科学、算法博弈论、组合数学与可计算性 + 25 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **130 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（85 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（86 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [原签名下不能以连通单调外延 SNP 定义的有限有界 CSP](https://github.com/zianyan233/extensional-snp-connected-counterexample/releases/tag/v1.0.0) | [10.5281/zenodo.25263658](https://doi.org/10.5281/zenodo.25263658) | [LICS 2026 · Bodirsky and Guzmán-Pro, §8, open problem 5, p. 20:24](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.20/LIPIcs.LICS.2026.20.pdf#page=24). 在原签名下否定问题 5。Lean 核验模板、有限诱导禁形界与无等号正规形的不可定义性，语法转换由正文证明。 |
 | [无维数依赖的多项式采样中网格规模的最优渐近阶](https://github.com/zianyan233/dimension-free-grid-sampling/releases/tag/v1.0.0) | [10.5281/zenodo.25263574](https://doi.org/10.5281/zenodo.25263574) | [Inventiones mathematicae · Becker, Klein, Slote, Volberg and Zhang, §2, Question 1, p. 475](https://link.springer.com/content/pdf/10.1007/s00222-024-01306-9.pdf#page=7). 单位根网格满足 B_K^K ≍ K/log K；η 分离网格的最坏情形底数为 1/(η√K) 量级。Lean 核验六个局部命题，渐近论证见正文，未声称给出有限 K 的精确最优值。 |
 | [Wronski 映射的二次 Plücker 不等式](https://github.com/zianyan233/wronski-plucker-inequalities/releases/tag/v1.0.0) | [10.5281/zenodo.25236224](https://doi.org/10.5281/zenodo.25236224) | [JAMS Early View · Karp–Purbhoo, §5.6, Problem 5.28 (authors’ v2, p. 69)](https://arxiv.org/pdf/2309.04645v2#page=69). 解答问题 5.28，不涉及 5.26；Lean 核验标量和坐标引理，表示论、半正定和 Toeplitz 判据是纸面证明。 |
 | [最大欧氏旅行商巡回的高斯投影](https://github.com/zianyan233/gaussian-projections-max-tsp/releases/tag/v1.0.0) | [10.5281/zenodo.25236043](https://doi.org/10.5281/zenodo.25236043) | [ICML 2025 · Gao et al., Appendix E, p. 21 (PMLR p. 18383), conjecture preceding Theorem E.1](https://raw.githubusercontent.com/mlresearch/v267/main/assets/gao25e/gao25e.pdf#page=21). 证明高斯投影的最优值界；Lean 核验七个有限几何与确定性步骤，不涵盖概率论证或任意巡回的提升。 |
