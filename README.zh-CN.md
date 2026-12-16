@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **138 个独立预印本、研究笔记与 Lean 4 仓库**（111 项理论计算机科学、算法博弈论、组合数学与可计算性 + 27 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **142 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **139 个独立预印本、研究笔记与 Lean 4 仓库**（112 项理论计算机科学、算法博弈论、组合数学与可计算性 + 27 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **143 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（99 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（100 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [转导式在线学习中的定义域大小与错误次数权衡](https://github.com/zianyan233/transductive-online-domain-lower-bound/releases/tag/v2.0.0) | [10.5281/zenodo.25278741](https://doi.org/10.5281/zenodo.25278741) | [NeurIPS 2025 · Chase, Hanneke, Moran and Shafer, §3 item 2, p. 10](https://proceedings.neurips.cc/paper_files/paper/2025/file/df59090e951681e0f98d40f131c4b628-Paper-Conference.pdf#page=10). 在 N 点、Littlestone 维数恰为 d 的最优概念类设计下给出匹配上界，回答 §3 第 2 问。Lean 核验已有下界、重复查询和所有整数参数。 |
 | [调和博弈中的末次迭代多项式收敛](https://github.com/zianyan233/harmonic-games-sublinear-ftrl-plus/releases/tag/v1.0.0) | [10.5281/zenodo.25277085](https://doi.org/10.5281/zenodo.25277085) | [NeurIPS 2024 · Legacci–Mertikopoulos–Papadimitriou–Piliouras–Pradelski, §5, p. 10](https://proceedings.neurips.cc/paper_files/paper/2024/file/df5a8051be8bf4eaaabceb67c6d48332-Paper-Conference.pdf#page=10). 给出无条件线性收敛猜想的六人反例。Lean 核验核心反例和全时距离界；渐近速率及高阶构造见正文。 |
 | [不带加性误差的相对智能学习](https://github.com/zianyan233/relatively-smart-zero-slack/releases/tag/v1.0.0) | [10.5281/zenodo.25265349](https://doi.org/10.5281/zenodo.25265349) | [COLT 2026 · Dughmi–Pour, §2, Definition 2.5, footnote 4 (PDF p. 6)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/dughmi26a/dughmi26a.pdf#page=6). 对无分布假设的可实现二分类学习给出纯乘性保证，包括认证误差为零的情形。Lean 核验编码、传递与尾界，所需概率前提见正文。 |
 | [公平贪心捕获法的失真何时高于均匀抽签](https://github.com/zianyan233/sortition-fair-greedy-distortion-separation/releases/tag/v1.0.0) | [10.5281/zenodo.25265346](https://doi.org/10.5281/zenodo.25265346) | [ICML 2024 · Ioannis Caragiannis, Evi Micha and Jannik Peters, §8, p. 9, ex-ante comparison](https://raw.githubusercontent.com/mlresearch/v235/main/assets/caragiannis24a/caragiannis24a.pdf#page=9). 用 6 人、3 席、9 选项的实例分离两种方法。Lean 核验见证与均匀抽签上界 1919/960；更强的 126/65 见正文。 |
