@@ -9,10 +9,10 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **127 个独立预印本、研究笔记与 Lean 4 仓库**（101 项理论计算机科学、算法博弈论、组合数学与可计算性 + 26 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **132 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **130 个独立预印本、研究笔记与 Lean 4 仓库**（104 项理论计算机科学、算法博弈论、组合数学与可计算性 + 26 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **135 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（88 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **近期预印本与研究笔记（91 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
@@ -24,6 +24,9 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [函数等价的带标注参数可以定义不同的逻辑](https://github.com/zianyan233/cmso-fragment-separation-without-dp/releases/tag/v1.0.0) | [10.5281/zenodo.25264627](https://doi.org/10.5281/zenodo.25264627) | [LICS 2026 · Sau et al., §11, item 2 (p. 80:23), functional equivalence without dp](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.80/LIPIcs.LICS.2026.80.pdf#page=23). 在不含不交路径谓词的 CMSO 中反驳一般蕴涵，不处理两个指定实例。Lean 核验单调性、正向翻译与区分句，逆向翻译见正文。 |
+| [KernelSHAP-IQ 的极限精度矩阵](https://github.com/zianyan233/kernelshap-iq-precision-matrix/releases/tag/v1.0.0) | [10.5281/zenodo.25264603](https://doi.org/10.5281/zenodo.25264603) | [ICML 2024 · Fumagalli et al., §3.2, p. 6, Conjecture 3.8](https://raw.githubusercontent.com/mlresearch/v235/main/assets/fumagalli24a/fumagalli24a.pdf#page=6). 证明猜想 3.8 的逐项公式，未处理 3.9 的估计量恒等式。Lean 核验可逆性、极限及其元素，收敛速度见正文。 |
+| [用严格次二次规模的割查询求有向图的精确全局最小割](https://github.com/zianyan233/subquadratic-directed-mincut-queries/releases/tag/v1.0.0) | [10.5281/zenodo.25264565](https://doi.org/10.5281/zenodo.25264565) | [arXiv:2607.26630v2 · Bals, Tinca and Nazari, §10 (p. 25)](https://arxiv.org/pdf/2607.26630v2#page=25). 对简单无权有向图，以至少 1−exp(−2) 的概率用 O(n^(11/6) log(2n)) 次查询找到精确最小割。Lean 核验有限推论，不含概率与查询复杂度界。 |
 | [以留一预测构造有界 VC 类中更大的好对](https://github.com/zianyan233/vc-good-pairs-trace-partition/releases/tag/v1.0.1) | [10.5281/zenodo.25264461](https://doi.org/10.5281/zenodo.25264461) | [LICS 2026 · Medrano Martín del Campo, §10, Question 5 (p. 72:16)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.72/LIPIcs.LICS.2026.72.pdf#page=16). 改进对称好对界对 VC 维的依赖，未声称最优。Lean 核验抽样和分块界，加权多数论证见正文。 |
 | [群的扰动随机子集之间的完全映射计数](https://github.com/zianyan233/random-hall-paige-counting/releases/tag/v1.0.0) | [10.5281/zenodo.25264334](https://doi.org/10.5281/zenodo.25264334) | [Inventiones mathematicae 240 (2025) · Müyesser–Pokrovskiy, §7.2, Counting aspect, p. 862 (first sentence)](https://discovery.ucl.ac.uk/id/eprint/10205648/1/Pokrovskiy_s00222-025-01328-x.pdf#page=84). 对允许的扰动给出一致的对数计数渐近式，不是编号为 7.2 的猜想。Lean 核验有限推论，概率估计与渐近计数见正文。 |
 | [原签名下不能以连通单调外延 SNP 定义的有限有界 CSP](https://github.com/zianyan233/extensional-snp-connected-counterexample/releases/tag/v1.0.0) | [10.5281/zenodo.25263658](https://doi.org/10.5281/zenodo.25263658) | [LICS 2026 · Bodirsky and Guzmán-Pro, §8, open problem 5, p. 20:24](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.20/LIPIcs.LICS.2026.20.pdf#page=24). 在原签名下否定问题 5。Lean 核验模板、有限诱导禁形界与无等号正规形的不可定义性，语法转换由正文证明。 |
