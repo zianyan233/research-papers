@@ -9,7 +9,7 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **140 个独立预印本、研究笔记与 Lean 4 仓库**（113 项理论计算机科学、算法博弈论、组合数学与可计算性 + 27 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **143 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **141 个独立预印本、研究笔记与 Lean 4 仓库**（114 项理论计算机科学、算法博弈论、组合数学与可计算性 + 27 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **144 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
 > - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
 > - **近期预印本与研究笔记（101 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
@@ -24,6 +24,7 @@
 
 | 研究笔记 | Zenodo | 已验证结论与范围 |
 |---|---|---|
+| [可数无原子布尔代数上的无限不变过滤](https://github.com/zianyan233/oligomorphic-infinite-descent/releases/tag/v1.0.1) | [10.5281/zenodo.25405246](https://doi.org/10.5281/zenodo.25405246) | [LICS 2026 · Yang、Bojańczyk 与 Klin，第 9 节第三问（p. 82:25）](https://drops.dagstuhl.de/storage/00lipics/lipics-vol380-lics2026/LIPIcs.LICS.2026.82/LIPIcs.LICS.2026.82.pdf#page=25)。可数无原子布尔代数的自由置换模具有无限严格下降链。Lean 检查可数性和不变下降链，寡态性由论文给出；不解决另外两问。 |
 | [转导式在线学习中的定义域大小与错误次数权衡](https://github.com/zianyan233/transductive-online-domain-lower-bound/releases/tag/v2.0.0) | [10.5281/zenodo.25278741](https://doi.org/10.5281/zenodo.25278741) | [NeurIPS 2025 · Chase, Hanneke, Moran and Shafer, §3 item 2, p. 10](https://proceedings.neurips.cc/paper_files/paper/2025/file/df59090e951681e0f98d40f131c4b628-Paper-Conference.pdf#page=10). 在 N 点、Littlestone 维数恰为 d 的最优概念类设计下给出匹配上界，回答 §3 第 2 问。Lean 核验已有下界、重复查询和所有整数参数。 |
 | [指数和达到光滑函数在线学习的完整极小极大损失](https://github.com/zianyan233/exponential-sums-online-learning/releases/tag/v1.0.0) | 未归档 | [COLT 2026 · Xie, §5, exponential sums (PDF p. 13)](https://raw.githubusercontent.com/mlresearch/v336/main/assets/xie26a/xie26a.pdf#page=13). 解决精确反馈与带符号实系数口径下的指数和分问，不包含三角多项式。Lean 核验比较和条件等式，插值步骤见正文。 |
 | [调和博弈中的末次迭代多项式收敛](https://github.com/zianyan233/harmonic-games-sublinear-ftrl-plus/releases/tag/v1.0.0) | [10.5281/zenodo.25277085](https://doi.org/10.5281/zenodo.25277085) | [NeurIPS 2024 · Legacci–Mertikopoulos–Papadimitriou–Piliouras–Pradelski, §5, p. 10](https://proceedings.neurips.cc/paper_files/paper/2024/file/df5a8051be8bf4eaaabceb67c6d48332-Paper-Conference.pdf#page=10). 给出无条件线性收敛猜想的六人反例。Lean 核验核心反例和全时距离界；渐近速率及高阶构造见正文。 |
