@@ -9,14 +9,18 @@
 
 > **关于本仓库与验证透明度说明（Expect Mistakes）**
 >
-> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **141 个独立预印本、研究笔记与 Lean 4 仓库**（114 项理论计算机科学、算法博弈论、组合数学与可计算性 + 27 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **144 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
+> 本仓库集中索引了通过 AI 辅助文献探索、LaTeX、Python 与 Lean 4 流水线快速生成的 **142 个独立预印本、研究笔记与 Lean 4 仓库**（114 项理论计算机科学、算法博弈论、组合数学与可计算性 + 28 项形式化数学与阻碍研究）以及 **1 份开放问题笔记库**（共 **145 个 Zenodo DOI**），同步镜像至 [wangyuanhongde.com](https://wangyuanhongde.com)。
 >
-> - **端到端 / 完整模块 Lean 4 内核已验证（23 篇 · 合计 `83,259` 行代码：13 篇 TCS/AGT/组合 + 10 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（22 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
-> - **近期预印本与研究笔记（101 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
+> - **端到端 / 完整模块 Lean 4 内核已验证（24 篇 · 合计 `85,136` 行代码：13 篇 TCS/AGT/组合 + 11 篇数学与阻碍研究）**：在 `Lean 4.25.0 / 4.33.1 / 4.36.0` 环境下（23 篇基于 `Mathlib`，`#24` 为纯原生 `Init` 零外部依赖）从数学定义出发证明至主定理，零 `sorry`，零自定义公理，且所有 `#print axioms` 仅依赖 Lean 标准公理（`{propext, Classical.choice, Quot.sound}`）。
+> - **近期预印本与研究笔记（102 项）**：均含范围明确的 Lean 验证；下表区分已解的子问题和仍开放的部分。
 > - **局部代数 / 有限实例 Lean 4 + Python 验证（其余 16 篇）**：每篇均包含完整编译 PDF、LaTeX 源码、独立 Python 验证脚本，以及验证核心代数恒等式或有限有理数极端例子的 `lean/*.lean` 文件（零 `sorry`），**但尚未从原始通用定义出发完成端到端 Lean 4 形式化**（因 AI 算力/额度限制暂时中止）。
 > - **诚邀审阅与挑错**：机器形式化证明仅检验所写定义内部的逻辑推导正确性，不能自动验证学术新颖性、文献引用准确性或形式化定义是否无意中弱化了原领域标准概念。**诚挚欢迎 TCS、AGT、组合数学与 Lean 4 领域的研究人员审阅 PDF、审计报告与 Lean 源码，并通过 Issue 或 PR 指出任意缺陷、定义偏差或反例。**
 
 ---
+
+## 最新预印本
+
+[海森堡字度量球的失真](https://github.com/zianyan233/acta-a5-heisenberg-word-balls/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/acta-a5-heisenberg-word-balls/blob/v1.0.0/paper/main.pdf) · [10.5281/zenodo.25445277](https://doi.org/10.5281/zenodo.25445277)。[原题出处：Acta Mathematica 229 (2022)，Naor–Young，附录 A，问题 A.5，第 195 页](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141)。Lean 核验了足以否定普适下界的 q = 2 反例；一般有限 q ≥ 2 的论证见正文。这是独立预印本，并非期刊发表。
 
 ## 近期预印本与研究笔记：含 Lean 验证
 
@@ -128,7 +132,7 @@
 | [Pseudo-Mallows 的中心向外排序](https://github.com/zianyan233/pseudo-mallows-center-out) · [PDF](https://github.com/zianyan233/pseudo-mallows-center-out/blob/main/paper/center-out.pdf) | [10.5281/zenodo.25129001](https://doi.org/10.5281/zenodo.25129001) | ICML 2026 §2.2。中心向外排序的联合反向 KL 与 ELBO 遗憾渐近为零；弱信号下非中心向外的排序不满足该性质。不声称有限样本最优。 |
 | [一元概率语言无有限句法表示](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation) · [PDF](https://github.com/zianyan233/unary-pfa-no-finite-syntactic-presentation/blob/main/paper/main.pdf) | [10.5281/zenodo.25129027](https://doi.org/10.5281/zenodo.25129027) | ICALP 2025 §3.5 / Dagstuhl 25141 §3.17。一个三状态有理概率自动机识别的语言，其句法凸幺半群没有有限表示。 |
 
-## 1. 已完成端到端 / 完整模块 Lean 4 内核验证的论文与研究（23 篇）
+## 1. 已完成端到端 / 完整模块 Lean 4 内核验证的论文与研究（24 篇）
 
 ### 1.1 十三篇理论计算机 / 算法博弈论 / 组合数学预印本（`lean/` / `lean4/`）
 
@@ -148,10 +152,11 @@
 | 28 | [**dagstuhl-atoms-chordal-vertex-deletion**](https://github.com/zianyan233/dagstuhl-atoms-chordal-vertex-deletion) · [PDF](https://github.com/zianyan233/dagstuhl-atoms-chordal-vertex-deletion/blob/main/paper/main.pdf)<br>Chordal Vertex Deletion Separates Atoms from Graphs Without Simplicial Vertices（Dagstuhl 25041 §4.3） | [10.5281/zenodo.25120743](https://doi.org/10.5281/zenodo.25120743) | [Atoms.lean](https://github.com/zianyan233/dagstuhl-atoms-chordal-vertex-deletion/blob/main/lean/Atoms.lean) | 446 行<br>Lean 4.25.0 | 解决 Dagstuhl 25041 §4.3：证明弦图点删问题（Chordal Vertex Deletion）严格分离无团割原子与无单纯顶点图类，附 Lean 4 形式化与穷举小图验证。 |
 | 29 | [**semple-steel-six-states**](https://github.com/zianyan233/semple-steel-six-states) · [PDF](https://github.com/zianyan233/semple-steel-six-states/blob/main/paper/main.pdf)<br>The Semple–Steel Threshold for Six-State Characters Is $n_6 = 19$ | [10.5281/zenodo.25120741](https://doi.org/10.5281/zenodo.25120741) | [SixStates.lean](https://github.com/zianyan233/semple-steel-six-states/blob/main/lean/SixStates.lean) · [Upper.lean](https://github.com/zianyan233/semple-steel-six-states/blob/main/lean/Upper.lean) · [DPTable.lean](https://github.com/zianyan233/semple-steel-six-states/blob/main/lean/DPTable.lean) | 7,448 行<br>27 模块（Lean 4.25.0） | 证明 Semple–Steel 六状态系统发育树定义阈值为精确值 $n_6 = 19$，附完整 DP 上界证书 Lean 4 形式化、已发表下界衔接与独立有限校验。 |
 
-### 1.2 十篇 Lean 4 形式化数学与阻碍研究仓库
+### 1.2 十一篇 Lean 4 形式化数学与阻碍研究仓库
 
 | 仓库、PDF 与标题 | Zenodo DOI | 核心 Lean 4 文件 | 范围说明 |
 |---|---|---|---|
+| [**acta-a5-heisenberg-word-balls**](https://github.com/zianyan233/acta-a5-heisenberg-word-balls/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/acta-a5-heisenberg-word-balls/blob/v1.0.0/paper/main.pdf)<br>海森堡字度量球的失真 | [10.5281/zenodo.25445277](https://doi.org/10.5281/zenodo.25445277) | [Lean 模块](https://github.com/zianyan233/acta-a5-heisenberg-word-balls/tree/v1.0.0/lean) · [公理审计](https://github.com/zianyan233/acta-a5-heisenberg-word-balls/blob/v1.0.0/verification/axiom-allowlist.tsv) | [Naor–Young 问题 A.5](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141)。六个模块与 17 项公理检查验证 q = 2 的否定答案；一般 q 在论文中证明。 |
 | [**superatom-tableaux-intersection**](https://github.com/zianyan233/superatom-tableaux-intersection) · [PDF](https://github.com/zianyan233/superatom-tableaux-intersection/blob/v1.0.0/paper/main.pdf)<br>Super atoms by intersection of marked affine words | [10.5281/zenodo.25192584](https://doi.org/10.5281/zenodo.25192584) | [U43.lean](https://github.com/zianyan233/superatom-tableaux-intersection/blob/v1.0.0/lean/BMP/W85/U43.lean) · [verification](https://github.com/zianyan233/superatom-tableaux-intersection/tree/v1.0.0/verification) | [Inventiones mathematicae 236 (2024)，猜想 2.22，第 494 页](https://link.springer.com/content/pdf/10.1007/s00222-024-01237-5.pdf#page=12)。Lean 4.33.1 直接证明原题的杨表集合相等，复核仅含三项标准公理。论文另给仿射证明；该独立论证不在 Lean 验证范围内。 |
 | [**monotone-polynomial-fixed-points**](https://github.com/zianyan233/monotone-polynomial-fixed-points) · [PDF](https://github.com/zianyan233/monotone-polynomial-fixed-points/blob/main/paper/main.pdf)<br>Fixed Points of Compositions of Monotone Polynomials | [10.5281/zenodo.25110288](https://doi.org/10.5281/zenodo.25110288) | [GeneralUpperBound.lean](https://github.com/zianyan233/monotone-polynomial-fixed-points/blob/main/lean/GeneralUpperBound.lean) (601 行) · [CubicSharp.lean](https://github.com/zianyan233/monotone-polynomial-fixed-points/blob/main/lean/CubicSharp.lean) (365 行) · [Witnesses.lean](https://github.com/zianyan233/monotone-polynomial-fixed-points/blob/main/lean/Witnesses.lean) (295 行) · [ExactCounts.lean.in](https://github.com/zianyan233/monotone-polynomial-fixed-points/blob/main/lean/ExactCounts.lean.in) (48 行) | 解决 Dagstuhl 25372 §5.5：在 Lean 4（1,309 行，零 `sorry`，23 条 `#print axioms`）中形式化复解析 Fatou 吸引盆引理、通用上界 $1+\sum_i(d_i-1)$、独立 Rolle+Descartes 三次上界 $N(3)\le 5$ 及 $(3,3),(3,5),(5,5),(7,7)$ 精确 `IsGreatest` 紧性；一般 Brouwer 有理可达性、重根计数加强与双链相交界（$4k-1$ 有理族、$I(2,1)=5$、$I(2,2)\in\{7,9\}$）见论文正文与 `scripts/` 精确有理 Sturm/区间验证脚本。 |
 | [**banach-sphere-homeomorphism-lean4**](https://github.com/zianyan233/banach-sphere-homeomorphism-lean4) · [PDF](https://github.com/zianyan233/banach-sphere-homeomorphism-lean4/blob/main/paper/main.pdf)<br>A Machine-Checked Proof in Lean 4 that Every Infinite-Dimensional Banach Space is Homeomorphic to Its Unit Sphere | [10.5281/zenodo.24931561](https://doi.org/10.5281/zenodo.24931561) | [mo-157725.lean](https://github.com/zianyan233/banach-sphere-homeomorphism-lean4/blob/main/lean/mo-157725.lean) (9,351 行) · [Audit.lean](https://github.com/zianyan233/banach-sphere-homeomorphism-lean4/blob/main/lean/Audit.lean) | 在 Lean 4 中完整端到端形式化证明任意无穷维 Banach 空间同胚于其单位球面（Klee / Bessaga–Pełczyński 定理）。 |
