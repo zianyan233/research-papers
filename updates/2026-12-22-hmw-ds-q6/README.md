@@ -15,3 +15,7 @@ The [technical note](NOTE.md) gives a conditional exclusion in a finite coloured
 - **Lean:** no Lean proof or Lean build is included or claimed for this finite-trace result. Exact replay is not formal proof of the full source question.
 
 AI-assisted research. No external peer review or endorsement is claimed. The separate [Natarajan-dimension report](https://github.com/zianyan233/product-natarajan-dimension-exact) addresses a different parameter and is not modified here.
+
+## Companion zero-defect results
+
+[C0 summary](C0-SUMMARY.md) records the exclusion of the 108-word raw model under its exact hypotheses, including the scope limits and the dependency archive that is not included in this update.
