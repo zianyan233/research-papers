@@ -1,0 +1,105 @@
+{
+  "R": [
+    {
+      "b": 5,
+      "floor": 0,
+      "charts": 12,
+      "matchingCharts": 1
+    },
+    {
+      "b": 5,
+      "floor": 1,
+      "charts": 12,
+      "matchingCharts": 1
+    },
+    {
+      "b": 7,
+      "floor": 0,
+      "charts": 10,
+      "matchingCharts": 1
+    },
+    {
+      "b": 7,
+      "floor": 1,
+      "charts": 14,
+      "matchingCharts": 1
+    },
+    {
+      "b": 9,
+      "floor": 0,
+      "charts": 13,
+      "matchingCharts": 1
+    },
+    {
+      "b": 9,
+      "floor": 1,
+      "charts": 13,
+      "matchingCharts": 1
+    },
+    {
+      "b": 11,
+      "floor": 0,
+      "charts": 10,
+      "matchingCharts": 1
+    },
+    {
+      "b": 11,
+      "floor": 1,
+      "charts": 14,
+      "matchingCharts": 1
+    },
+    {
+      "b": 13,
+      "floor": 0,
+      "charts": 13,
+      "matchingCharts": 1
+    },
+    {
+      "b": 13,
+      "floor": 1,
+      "charts": 13,
+      "matchingCharts": 1
+    },
+    {
+      "b": 15,
+      "floor": 0,
+      "charts": 10,
+      "matchingCharts": 1
+    },
+    {
+      "b": 15,
+      "floor": 1,
+      "charts": 14,
+      "matchingCharts": 1
+    }
+  ],
+  "P": [
+    {
+      "k": 1,
+      "charts": 3
+    },
+    {
+      "k": 2,
+      "charts": 6
+    },
+    {
+      "k": 3,
+      "charts": 8,
+      "matchingQCharts": 1
+    },
+    {
+      "k": 4,
+      "charts": 8,
+      "matchingQCharts": 1
+    },
+    {
+      "k": 5,
+      "charts": 8,
+      "matchingQCharts": 1
+    }
+  ],
+  "fixedCorner": {
+    "charts": 4,
+    "unimodularCharts": 4
+  }
+}
