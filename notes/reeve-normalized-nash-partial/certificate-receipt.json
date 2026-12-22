@@ -1,0 +1,51 @@
+{
+  "title": "Exact verification receipt: terminating Reeve chart families",
+  "publication_status": "PARTIAL",
+  "normalized_toric_nash": true,
+  "characteristic": 0,
+  "claim_scope": [
+    "all Q(k), k>=1",
+    "all P(k), k>=1",
+    "literal CFH chart of R(b,l), b odd >=5, l=0 or 1"
+  ],
+  "historical_unbounded_reduction": {
+    "normalized_types": 45,
+    "actual_mod4_phase_states": 150,
+    "chart_records": 1144,
+    "returning_caps": 146,
+    "anchored_box_exits": 454,
+    "thin_exits": 544,
+    "thin_exit_breakdown": {
+      "first_rail_templates": 154,
+      "additional_exact_rail_aliases": 168,
+      "anchored_half_boxes": 116,
+      "compact_copies": 106
+    },
+    "returning_cap_rule": "-4 <= 2*n_next - n <= 1 for doubled width n"
+  },
+  "historical_finite_graph": {
+    "first_entry_cap_pairs": 851,
+    "initial_Q_roots": 63,
+    "distinct_canonical_roots": 882,
+    "expanded_nonterminal_nodes": 1652,
+    "chart_edges": 13603,
+    "recognized_terminal_nodes": 767,
+    "failures": 0,
+    "maximum_steps_to_known_terminal": 8,
+    "independent_check": {
+      "minimizer_inequalities": 2235316,
+      "rays": 55328,
+      "exact_cover_area_checks": true,
+      "legacy_fnv64": "fb94bf1c8c529187"
+    },
+    "graph_and_full_replay_included": false
+  },
+  "included_replay": {
+    "source": "replay.mjs",
+    "expected": "replay-expected.json",
+    "verifies": "Twelve CFH chart identifications; five whole first-fan P counts, including three P-to-Q identities; complete four-chart fixed-corner terminal fan.",
+    "does_not_verify": "All-parameter reduction, all auxiliary rail/box proofs or the historical finite graph."
+  },
+  "lean_verified": false,
+  "all_reeve_parameters_resolved": false
+}
