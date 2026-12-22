@@ -212,3 +212,15 @@ lean -DwarningAsError=true lean/EndToEnd.lean
 (For example, using `lake --dir <path-to-mathlib-project> env lean -DwarningAsError=true lean/EndToEnd.lean`; for standalone `#24 chores-efx-3agent`, run `cd lean4 && lake build` under `leanprover/lean4:v4.36.0`.)
 
 **Issues, critiques, definition checks, and counterexamples are warmly welcomed.**
+
+
+## 2026-12-22 — archived partial research updates
+
+The following six directions were paused on December 22. These are scoped research notes and finite verification material, **not additional completed preprints or new Lean kernel-verified original-question solutions**. Incomplete proof archives and limits of the included replays are stated in the respective notes. No new DOI is claimed for these updates.
+
+- [Erdős #282, odd greedy](https://github.com/zianyan233/erdos282-odd-greedy-notes/tree/main/updates/2026-12-22): carried valuations, p=317 band and corridor results.
+- [Erdős #282, square variant](https://github.com/zianyan233/erdos282-square-greedy-notes/tree/main/updates/2026-12-22): exact denominator-grid crossing results and first-threshold obstructions.
+- [Greenfeld–Tao Question 10.4](notes/annals-q10-4-rank-four-15-point/): periodic replacement for specified rank-four 15-point stencils.
+- [Reeve normalized Nash blowups](notes/reeve-normalized-nash-partial/): terminating specified chart families and finite reproducibility controls.
+- [Hanneke–Moran–Waknine, COLT 2024 Question 6](updates/2026-12-22-hmw-ds-q6/): scoped finite DS-product trace obstructions.
+- [Directed Detour4](https://github.com/zianyan233/mo-open-problems-notes/tree/main/directed-detour4): exact local continuation reductions, reconstruction, and representation limits.
