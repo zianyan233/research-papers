@@ -9,11 +9,12 @@
 
 > **About This Archive & Verification Transparency (Expect Mistakes)**
 >
-> This repository indexes **156 standalone preprint, research-note, and Lean 4 repositories** (124 in theoretical computer science, algorithmic game theory, combinatorics, and computability + 32 formal mathematics and obstruction studies) and **1 open-problems notes compendium**, backed by **161 Zenodo DOIs** and generated rapidly via an AI-assisted literature-probing, LaTeX, Python, and Lean 4 pipeline. See also [wangyuanhongde.com](https://wangyuanhongde.com).
+> This repository indexes **157 standalone preprint, research-note, and Lean 4 repositories** (124 in theoretical computer science, algorithmic game theory, combinatorics, and computability + 33 mathematics and obstruction studies) and **1 open-problems notes compendium**, backed by **162 Zenodo DOIs** and generated rapidly via an AI-assisted literature-probing, LaTeX, Python, and Lean 4 pipeline. See also [wangyuanhongde.com](https://wangyuanhongde.com).
 >
 > - **End-to-End / Full-Module Lean 4 Kernel-Verified (25 repos · `86,041` lines total: 13 TCS/AGT/Combinatorics + 12 Math/Obstructions)**: Formalized from mathematical definitions to main theorems in `Lean 4.25.0 / 4.33.1 / 4.36.0 / 4.37.0-rc2` (Mathlib for 24 repos; standalone zero-Mathlib `Init` for #24), compiling with zero `sorry`, zero custom axioms, and every `#print axioms` query reporting only Lean standard axioms (`{propext, Classical.choice, Quot.sound}`).
 > - **Recent preprints and notes with Lean checks (115 repos)**: The 115 recent papers and notes below distinguish the exact subquestions answered from surrounding open questions.
 > - **Algebraic / Finite-Instance Lean 4 + Python Checks (16 remaining papers)**: Each contains a compiled PDF, LaTeX source, independent Python verification scripts, and `lean/*.lean` proofs checking key algebraic identities and finite rational extremal instances (with zero `sorry`), **but not end-to-end formalizations from raw general definitions**. Full end-to-end formalization across these 16 papers is currently paused due to AI compute/quota limits.
+> - **Paper Proof + Exact Python Verification, No Lean 4 (1 repo)**: See Section 3 below for self-contained manuscript + zero-float exact verification without Lean 4 formalization.
 > - **Call for Audit**: Machine-checked proofs only verify logic inside the stated Lean definitions—they do not automatically verify academic novelty, literature attribution, or fidelity to standard informal definitions. **Peer researchers in TCS, AGT, combinatorics, and Lean 4 are warmly invited to inspect the PDFs, audits, and Lean code, and to open Issues or PRs flagging any flaws, definition mismatches, or counterexamples.**
 
 ---
@@ -209,13 +210,21 @@ These notes each address the specific question or branch named below, not every 
 
 ---
 
-## 3. Open Problems Notes Compendium
+## 3. Standalone Paper Preprints with Exact Python Verification (No Lean 4)
+
+| Repository, PDF & Title | Zenodo DOI | Verification | Scope |
+|---|---|---|---|
+| [**hare-vavra-padic-decimation**](https://github.com/zianyan233/hare-vavra-padic-decimation/releases/tag/v1.0.0) · [PDF](https://github.com/zianyan233/hare-vavra-padic-decimation/blob/main/paper/main.pdf)<br>Decimation, Maximal Dimension, and Self-Similarity of $p$-adic Path Sets | [10.5281/zenodo.25557614](https://doi.org/10.5281/zenodo.25557614) | Pure-Python exact `int`/`Fraction` suite (`verify_hare_vavra.py`, 6 suites, 0 floats; no Lean 4 formalization) | Addresses Hare & Vávra (*J. Fractal Geom.* **11** (2024), 247–287, DOI `10.4171/JFG/154`), §8 open questions (pp. 284–285). Complete phase-class dimension formula and small-stride forbidden-word test for (Q1); finite-quotient characterization, saturated carry automaton (automatic translation rationality and fixed-arity condition (C) decision with unknown exponents), affine rigidity & de Bruijn cycle criterion for $A_0 + p^L C_D$, explicit non-self-similar maximal-dimension decimations, and a self-contained Fourier-decay decimation theorem for (Q2). Unbounded-arity condition (C) decidability remains open. |
+
+---
+
+## 4. Open Problems Notes Compendium
 
 - [**zianyan233/mo-open-problems-notes**](https://github.com/zianyan233/mo-open-problems-notes) ([DOI: 10.5281/zenodo.24922207](https://doi.org/10.5281/zenodo.24922207)) — Partial results, literature audits, and exact computational bounds on open MathOverflow / TCS problems.
 
 ---
 
-## 4. How to Reproduce the Lean 4 Checks
+## 5. How to Reproduce the Lean 4 Checks
 
 In an environment with **Lean 4.33.1 + Mathlib**, each end-to-end file can be verified directly with warnings treated as errors:
 
